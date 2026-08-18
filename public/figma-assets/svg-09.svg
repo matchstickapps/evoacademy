@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1920" height="1210" viewBox="0 0 1920 1210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1116607234" clip-path="url(#clip0_0_244)">
+<path id="Rectangle 3" d="M0 0H1920V1160C1920 1187.61 1897.61 1210 1870 1210H50C22.3858 1210 0 1187.61 0 1160V0Z" fill="#0A00B8"/>
+<g id="Vector" filter="url(#filter0_g_0_244)">
+<path d="M1563.51 164.538C1496.92 232.237 1513.26 339.806 1551.56 416.769C1601.32 516.84 1693.75 583.781 1765.02 667.185C1826.87 739.988 1895.23 887.818 1784.79 953.938C1689.37 1010.92 1611.23 877.223 1573.18 810.497C1529.56 733.305 1471.51 638.49 1374.75 624.528C1278.55 610.715 1216.09 707.638 1221.7 794.983C1228.34 896.362 1353.66 1020.27 1282.02 1116.83C1251.04 1158.78 1321.51 1198.3 1352.34 1156.91C1401.11 1091.01 1386.19 1007.15 1356.33 936.639C1337.58 892.733 1309.52 849.021 1303.17 801.259C1297.88 761.855 1313.57 699.957 1363.51 705.563C1455.43 715.238 1499.65 857.195 1544.68 921.306C1586.3 980.314 1642.9 1035.86 1717.09 1045.87C1790.72 1055.73 1858.7 1014.12 1894.45 951.018C1937.49 875.213 1926.51 786.726 1889.73 710.771C1844.62 617.925 1762.38 553.119 1694.04 478.874C1660.94 442.787 1629.24 402.587 1611.8 356.041C1596.57 315.768 1582.3 230.59 1637.3 210.631C1681.37 194.623 1738.29 252.346 1766.23 278.676C1806.18 316 1841.84 358.158 1871.34 404.347C1933.96 502.183 1970.84 613.461 1977.44 729.486C1980.56 781.468 2061.49 781.919 2058.37 729.936C2046.95 521.394 1949.92 319.82 1785.69 188.178C1722.62 137.781 1630.96 95.8719 1563.51 164.538Z" fill="#070069"/>
+</g>
+<g id="AI computer sticker_2 1">
+</g>
+</g>
+<defs>
+<filter id="filter0_g_0_244" x="1191.35" y="98.5538" width="897.107" height="1105.88" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.5 0.5" numOctaves="3" seed="4226" />
+<feDisplacementMap in="shape" scale="60" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect1_texture_0_244">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<clipPath id="clip0_0_244">
+<rect width="1920" height="1210" fill="white"/>
+</clipPath>
+</defs>
+</svg>
