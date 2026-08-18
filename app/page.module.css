@@ -11,8 +11,6 @@
 
 .canvas {
   background: var(--deep-blue);
-  margin: 0 auto;
-  max-width: 1920px;
   overflow: hidden;
   position: relative;
   width: 100%;
@@ -38,6 +36,19 @@
   overflow: hidden;
   position: relative;
   z-index: 1;
+}
+
+.heroInner,
+.programmeInner {
+  height: 100%;
+  margin: 0 auto;
+  max-width: 1920px;
+  position: relative;
+  width: 100%;
+}
+
+.heroInner {
+  overflow: hidden;
 }
 
 .header {
@@ -344,6 +355,10 @@
   z-index: 3;
 }
 
+.programmeInner {
+  z-index: 1;
+}
+
 .programmeBackground {
   object-fit: fill;
   z-index: 0;
@@ -388,10 +403,10 @@
   gap: min(1.041667vw, 20px);
   grid-template-columns: repeat(5, 1fr);
   height: 38.84%;
-  left: -2.45%;
+  left: 0;
   position: absolute;
   top: 28.35%;
-  width: 104.9%;
+  width: 100%;
   z-index: 4;
 }
 
@@ -445,9 +460,11 @@
   display: grid;
   font-family: var(--font-accent), sans-serif;
   grid-template-columns: 2.5fr repeat(3, 1fr);
-  left: 13%;
+  left: 50%;
+  max-width: 1382px;
   position: absolute;
   top: 22%;
+  transform: translateX(-50%);
   width: 72%;
 }
 
@@ -532,7 +549,7 @@
   }
 
   .hero {
-    height: clamp(1060px, 290vw, 1190px);
+    height: clamp(960px, 255vw, 1080px);
     min-height: 0;
   }
 
@@ -565,19 +582,19 @@
   .heroOrbit {
     left: -240px;
     opacity: 0.35;
-    top: 265px;
+    top: 230px;
     transform: rotate(105deg);
-    width: 430px;
+    width: 390px;
   }
 
   .heroCopy {
     left: 22px;
-    top: 122px;
+    top: 116px;
     width: calc(100% - 44px);
   }
 
   .heroCopy h1 {
-    font-size: clamp(3.75rem, 18.8vw, 5rem);
+    font-size: clamp(3.35rem, 16.6vw, 4.4rem);
     letter-spacing: -0.055em;
     line-height: 0.9;
   }
@@ -588,10 +605,10 @@
   }
 
   .heroSubtitle {
-    font-size: clamp(1.55rem, 7.1vw, 2rem);
+    font-size: clamp(1.35rem, 6.2vw, 1.75rem);
     left: 23px;
     line-height: 1.08;
-    top: 365px;
+    top: 318px;
     width: min(86%, 430px);
   }
 
@@ -606,51 +623,51 @@
 
   .photoTeam {
     left: 6vw;
-    top: 500px;
+    top: 440px;
     transform: rotate(-6deg);
-    width: clamp(150px, 44vw, 260px);
+    width: clamp(140px, 40vw, 230px);
   }
 
   .photoSpeaker {
     left: auto;
     right: 4vw;
-    top: 478px;
+    top: 415px;
     transform: rotate(7deg);
-    width: clamp(120px, 36vw, 220px);
+    width: clamp(112px, 32vw, 190px);
   }
 
   .photoLaptop {
     left: auto;
     right: 5vw;
-    top: 690px;
+    top: 600px;
     transform: rotate(5deg);
-    width: clamp(150px, 44vw, 260px);
+    width: clamp(140px, 40vw, 230px);
   }
 
   .photoSketch {
     left: 4vw;
-    top: 720px;
+    top: 630px;
     transform: rotate(-4deg);
-    width: clamp(170px, 50vw, 280px);
+    width: clamp(155px, 46vw, 245px);
   }
 
   .starsSticker {
     left: auto;
     right: 10px;
-    top: 395px;
+    top: 350px;
     transform: rotate(8deg);
-    width: clamp(86px, 25vw, 120px);
+    width: clamp(78px, 22vw, 108px);
   }
 
   .chatbotSticker {
-    left: 12vw;
-    top: 890px;
+    left: 10vw;
+    top: 775px;
     transform: rotate(-10deg);
-    width: clamp(76px, 22vw, 106px);
+    width: clamp(70px, 20vw, 96px);
   }
 
   .sectionTitle h2 {
-    font-size: clamp(3.25rem, 15vw, 4.5rem);
+    font-size: clamp(3rem, 13vw, 4rem);
     line-height: 0.92;
   }
 
@@ -659,7 +676,7 @@
   }
 
   .whyTitle {
-    bottom: 54px;
+    bottom: 38px;
     left: 50%;
     top: auto;
     transform: translateX(-50%);
@@ -667,7 +684,7 @@
   }
 
   .videoSection {
-    height: clamp(230px, 68vw, 300px);
+    height: clamp(220px, 60vw, 270px);
     min-height: 0;
   }
 
@@ -676,8 +693,8 @@
   }
 
   .playButton {
-    height: 66px;
-    width: 66px;
+    height: 58px;
+    width: 58px;
   }
 
   .closeVideo {
@@ -689,7 +706,7 @@
   }
 
   .programme {
-    height: 990px;
+    height: 880px;
     min-height: 0;
     overflow: visible;
   }
@@ -701,20 +718,20 @@
 
   .tealSwoosh {
     left: -310px;
-    top: 190px;
+    top: 150px;
     width: 590px;
   }
 
   .computerSticker {
     left: 18px;
-    top: -58px;
+    top: -50px;
     transform: rotate(-10deg);
-    width: 112px;
+    width: 100px;
   }
 
   .programmeTitle {
     left: 50%;
-    top: 82px;
+    top: 70px;
     transform: translateX(-50%);
     width: clamp(170px, 48vw, 230px);
   }
@@ -730,7 +747,7 @@
     position: absolute;
     right: 24px;
     text-transform: uppercase;
-    top: 178px;
+    top: 150px;
     z-index: 6;
   }
 
@@ -739,7 +756,7 @@
     display: flex;
     filter: drop-shadow(0 10px 20px rgb(0 0 0 / 0.34));
     gap: 16px;
-    height: 540px;
+    height: 465px;
     left: 0;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
@@ -747,7 +764,7 @@
     scroll-padding-inline: 24px;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-    top: 220px;
+    top: 190px;
     width: 100%;
   }
 
@@ -773,15 +790,15 @@
   }
 
   .imageSticker {
-    bottom: 38px;
+    bottom: 30px;
     right: 24px;
-    width: 112px;
+    width: 100px;
   }
 
   .footer {
     height: auto;
-    min-height: 610px;
-    padding: 84px 24px 48px;
+    min-height: 570px;
+    padding: 72px 24px 44px;
   }
 
   .footerContent {
@@ -791,6 +808,7 @@
     left: auto;
     position: relative;
     top: auto;
+    transform: none;
     width: 100%;
   }
 

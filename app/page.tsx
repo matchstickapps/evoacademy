@@ -79,6 +79,7 @@ export default function Home() {
     <main className={styles.page} id="top">
       <div className={styles.canvas}>
         <section aria-labelledby="hero-heading" className={styles.hero}>
+          <div className={styles.heroInner}>
           <Image
             aria-hidden="true"
             alt=""
@@ -186,6 +187,7 @@ export default function Home() {
           />
 
           <SectionTitle className={styles.whyTitle}>Why?</SectionTitle>
+          </div>
         </section>
 
         <VideoShowcase />
@@ -200,6 +202,7 @@ export default function Home() {
             src={asset("svg-09.svg")}
             unoptimized
           />
+          <div className={styles.programmeInner}>
           <Image
             aria-hidden="true"
             alt=""
@@ -246,6 +249,7 @@ export default function Home() {
             src={asset("raw-13.png")}
             width={348}
           />
+          </div>
         </section>
 
         <footer className={styles.footer}>
