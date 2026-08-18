@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import styles from "./page.module.css";
 import VideoShowcase from "./video-showcase";
 
@@ -211,10 +212,10 @@ export default function Home() {
                 Five hands-on days for young people to work with industry mentors, shape an idea and turn it into
                 something they can present, share and be proud of.
               </p>
-              <a className={styles.showcaseCta} href="#programme">
+              <Link className={styles.showcaseCta} href="/work-experience-2026">
                 2026 Showcase
                 <span aria-hidden="true">↗</span>
-              </a>
+              </Link>
             </div>
           </div>
         </section>

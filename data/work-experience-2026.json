@@ -1,0 +1,478 @@
+{
+  "year": 2026,
+  "name": "Work Experience 2026",
+  "description": "Six weeks of practical creative work experience, bringing one school into the studio each week. Every cohort works in six small teams to research, design, build and present an original response to a live brief.",
+  "duration": "6 weeks",
+  "schoolCount": 6,
+  "teamCount": 36,
+  "schools": [
+    {
+      "slug": "bishop-foxs",
+      "name": "Bishop Fox’s",
+      "shortName": "BFX",
+      "week": 1,
+      "location": "Taunton",
+      "studentCount": 26,
+      "summary": "Bishop Fox’s opened the programme with a week focused on identity, product storytelling and ideas that make everyday movement feel more inclusive.",
+      "heroImage": "/figma-assets/raw-07.jpeg",
+      "teams": [
+        {
+          "slug": "spark-studio",
+          "name": "Spark Studio",
+          "description": "Spark Studio designed a campaign that helps first-time creators turn an initial sketch into a confident public pitch.",
+          "callout": "Small ideas become powerful when everyone gets a hand in shaping them.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Spark Studio collaborating around a laptop" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Early trainer concepts sketched by Spark Studio" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Spark Studio showcase film" }
+          ]
+        },
+        {
+          "slug": "sole-story",
+          "name": "Sole Story",
+          "description": "Sole Story explored how footwear can carry personal memories, using interviews and visual research to shape a limited-edition concept.",
+          "callout": "Every step leaves a story worth sharing.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Sole Story footwear concept sketch" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Sole Story building its final presentation" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Sole Story showcase film" }
+          ]
+        },
+        {
+          "slug": "rewear-lab",
+          "name": "Rewear Lab",
+          "description": "Rewear Lab created a circular design service that gives well-loved shoes a second life through repair, swaps and customisation.",
+          "callout": "The most sustainable product is the one people want to keep.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Rewear Lab researching circular design" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Rewear Lab reviewing its service concept" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Rewear Lab showcase film" }
+          ]
+        },
+        {
+          "slug": "step-forward",
+          "name": "Step Forward",
+          "description": "Step Forward imagined a mentoring platform that connects young people with local creative and digital careers.",
+          "callout": "Confidence grows when the next step is visible.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Step Forward presenting an early idea" },
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Step Forward listening during feedback" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Step Forward showcase film" }
+          ]
+        },
+        {
+          "slug": "fresh-tracks",
+          "name": "Fresh Tracks",
+          "description": "Fresh Tracks developed a youth-led launch plan for a colourful everyday trainer made for movement and self-expression.",
+          "callout": "Design for the life people actually live.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Fresh Tracks discussing the live brief" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Fresh Tracks refining its campaign deck" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Fresh Tracks showcase film" }
+          ]
+        },
+        {
+          "slug": "loop-collective",
+          "name": "Loop Collective",
+          "description": "Loop Collective built a community activation that turns unused retail space into a place to learn, make and exchange skills.",
+          "callout": "A good space gives something back to its community.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Loop Collective reviewing a shared idea" },
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Loop Collective working together" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Loop Collective showcase film" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "northbridge-academy",
+      "name": "Northbridge Academy",
+      "shortName": "NBA",
+      "week": 2,
+      "location": "Bristol",
+      "studentCount": 31,
+      "summary": "Northbridge Academy explored digital belonging and developed products, services and campaigns designed to make technology feel more human.",
+      "heroImage": "/figma-assets/raw-11.jpeg",
+      "teams": [
+        {
+          "slug": "pixel-north",
+          "name": "Pixel North",
+          "description": "Pixel North created a visual identity for a youth technology festival built around experimentation and open access.",
+          "callout": "Technology feels exciting when everyone is invited in.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Pixel North presenting its festival idea" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Pixel North designing its visual identity" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Pixel North showcase film" }
+          ]
+        },
+        {
+          "slug": "open-door",
+          "name": "Open Door",
+          "description": "Open Door designed a welcoming digital guide that helps students find clubs, support and new communities at school.",
+          "callout": "Belonging begins with one clear invitation.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Open Door gathering student feedback" },
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Open Door prototyping its digital guide" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Open Door showcase film" }
+          ]
+        },
+        {
+          "slug": "bright-byte",
+          "name": "Bright Byte",
+          "description": "Bright Byte proposed bite-sized creative technology lessons led by young people and shared across local schools.",
+          "callout": "The best way to learn something is to teach it forward.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Bright Byte collaborating on lesson ideas" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Bright Byte testing a workshop format" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Bright Byte showcase film" }
+          ]
+        },
+        {
+          "slug": "signal-studio",
+          "name": "Signal Studio",
+          "description": "Signal Studio developed a positive social campaign that helps teenagers recognise and manage digital overload.",
+          "callout": "Attention is valuable—design should respect it.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Signal Studio discussing digital wellbeing" },
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Signal Studio sharing its campaign" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Signal Studio showcase film" }
+          ]
+        },
+        {
+          "slug": "green-screen",
+          "name": "Green Screen",
+          "description": "Green Screen imagined a transparent labelling system that makes the environmental impact of digital services easier to understand.",
+          "callout": "Invisible impact still deserves a visible measure.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Green Screen researching digital impact" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Green Screen sketching its label system" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Green Screen showcase film" }
+          ]
+        },
+        {
+          "slug": "shift-lab",
+          "name": "Shift Lab",
+          "description": "Shift Lab designed a careers challenge that lets students try short, realistic tasks from six different industries.",
+          "callout": "Trying the work makes the future feel real.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Shift Lab developing its challenge" },
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Shift Lab reviewing mentor feedback" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Shift Lab showcase film" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "harbour-view-college",
+      "name": "Harbour View College",
+      "shortName": "HVC",
+      "week": 3,
+      "location": "Weston-super-Mare",
+      "studentCount": 28,
+      "summary": "Harbour View College tackled coastal challenges, combining community research with energetic brand, service and product thinking.",
+      "heroImage": "/figma-assets/raw-14.jpeg",
+      "teams": [
+        {
+          "slug": "harbour-makers",
+          "name": "Harbour Makers",
+          "description": "Harbour Makers proposed a seasonal makers market that gives young creatives a low-risk place to test and sell ideas.",
+          "callout": "A first customer can change the direction of an idea.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Harbour Makers pitching the market" },
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Harbour Makers collaborating" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Harbour Makers showcase film" }
+          ]
+        },
+        {
+          "slug": "tide-turners",
+          "name": "Tide Turners",
+          "description": "Tide Turners designed an upbeat behaviour-change campaign that makes beach cleaning social, visible and rewarding.",
+          "callout": "Many small actions can turn a whole tide.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Tide Turners shaping its campaign" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Tide Turners reviewing final ideas" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Tide Turners showcase film" }
+          ]
+        },
+        {
+          "slug": "waveform",
+          "name": "Waveform",
+          "description": "Waveform created a platform for local musicians to share rehearsal space, find collaborators and reach new audiences.",
+          "callout": "Creative scenes grow when people can find each other.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Waveform listening to peer feedback" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Waveform designing its platform" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Waveform showcase film" }
+          ]
+        },
+        {
+          "slug": "blue-loop",
+          "name": "Blue Loop",
+          "description": "Blue Loop developed a refill-and-return system for independent food businesses along the seafront.",
+          "callout": "Convenience and circularity should work together.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Blue Loop researching refill services" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Blue Loop sketching its return system" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Blue Loop showcase film" }
+          ]
+        },
+        {
+          "slug": "dockside-digital",
+          "name": "Dockside Digital",
+          "description": "Dockside Digital built a walking-story concept that reveals overlooked local histories through audio and augmented content.",
+          "callout": "Place becomes memorable when its stories are heard.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Dockside Digital planning story routes" },
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Dockside Digital presenting its prototype" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Dockside Digital showcase film" }
+          ]
+        },
+        {
+          "slug": "current-crew",
+          "name": "Current Crew",
+          "description": "Current Crew imagined a peer network that connects teenagers with local volunteering and community projects.",
+          "callout": "Momentum starts when people move together.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Current Crew mapping community needs" },
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Current Crew refining its network" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Current Crew showcase film" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "redwood-technical-school",
+      "name": "Redwood Technical School",
+      "shortName": "RTS",
+      "week": 4,
+      "location": "Bath",
+      "studentCount": 30,
+      "summary": "Redwood Technical School explored how design can make public services, local opportunities and shared spaces easier for young people to use.",
+      "heroImage": "/figma-assets/raw-16.jpeg",
+      "teams": [
+        {
+          "slug": "future-form",
+          "name": "Future Form",
+          "description": "Future Form created a modular study space that adapts to focused work, collaboration and creative making.",
+          "callout": "The room should change with the work.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Future Form modelling its study space" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Future Form sketching spatial ideas" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Future Form showcase film" }
+          ]
+        },
+        {
+          "slug": "kindred",
+          "name": "Kindred",
+          "description": "Kindred developed an intergenerational skills exchange pairing young people with residents who have knowledge to share.",
+          "callout": "Useful knowledge should travel in both directions.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Kindred listening during research" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Kindred reviewing the exchange model" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Kindred showcase film" }
+          ]
+        },
+        {
+          "slug": "made-local",
+          "name": "Made Local",
+          "description": "Made Local designed a discovery brand for independent businesses, workshops and creative experiences across the city.",
+          "callout": "Local becomes exciting when discovery feels effortless.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Made Local presenting its discovery brand" },
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Made Local working on the campaign" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Made Local showcase film" }
+          ]
+        },
+        {
+          "slug": "reset-studio",
+          "name": "Reset Studio",
+          "description": "Reset Studio proposed calm, bookable reset spaces for students who need a short break from busy school environments.",
+          "callout": "A pause can be part of making progress.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Reset Studio discussing student needs" },
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Reset Studio researching restorative spaces" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Reset Studio showcase film" }
+          ]
+        },
+        {
+          "slug": "north-star",
+          "name": "North Star",
+          "description": "North Star created a simple goal-setting tool that translates big ambitions into visible weekly actions.",
+          "callout": "Direction matters more than having every answer.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "North Star sketching its planning tool" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "North Star building its prototype" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "North Star showcase film" }
+          ]
+        },
+        {
+          "slug": "civic-spark",
+          "name": "Civic Spark",
+          "description": "Civic Spark designed a youth-friendly way to propose, debate and vote on improvements to shared neighbourhood spaces.",
+          "callout": "Participation works when the process feels made for you.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Civic Spark debating local priorities" },
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Civic Spark presenting its voting concept" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Civic Spark showcase film" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "meadow-park-academy",
+      "name": "Meadow Park Academy",
+      "shortName": "MPA",
+      "week": 5,
+      "location": "Frome",
+      "studentCount": 29,
+      "summary": "Meadow Park Academy centred nature, food and wellbeing, turning local observations into practical services and expressive campaigns.",
+      "heroImage": "/figma-assets/raw-15.jpeg",
+      "teams": [
+        {
+          "slug": "field-notes",
+          "name": "Field Notes",
+          "description": "Field Notes designed an outdoor learning journal that rewards curiosity, observation and repeat visits to local green spaces.",
+          "callout": "Looking closely is the first creative skill.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Field Notes developing its journal" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Field Notes sketching observation prompts" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Field Notes showcase film" }
+          ]
+        },
+        {
+          "slug": "seed-and-sole",
+          "name": "Seed & Sole",
+          "description": "Seed & Sole imagined a shoe-care kit whose packaging can be planted to grow pollinator-friendly flowers.",
+          "callout": "A product can leave something better behind.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Seed and Sole sketching its product" },
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Seed and Sole collaborating on packaging" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Seed and Sole showcase film" }
+          ]
+        },
+        {
+          "slug": "good-growth",
+          "name": "Good Growth",
+          "description": "Good Growth created a student-run micro-grant for small ideas that improve the school environment.",
+          "callout": "Give young ideas a little room and they grow quickly.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Good Growth pitching the micro-grant" },
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Good Growth receiving feedback" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Good Growth showcase film" }
+          ]
+        },
+        {
+          "slug": "common-ground",
+          "name": "Common Ground",
+          "description": "Common Ground developed a shared garden programme designed around food, conversation and practical wellbeing skills.",
+          "callout": "Shared work makes shared ground.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Common Ground researching wellbeing" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Common Ground mapping its garden programme" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Common Ground showcase film" }
+          ]
+        },
+        {
+          "slug": "wild-type",
+          "name": "Wild Type",
+          "description": "Wild Type built a bold identity for youth-led nature events that feel energetic, social and culturally relevant.",
+          "callout": "Nature does not need to look quiet to matter.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Wild Type creating its identity system" },
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Wild Type presenting the campaign" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Wild Type showcase film" }
+          ]
+        },
+        {
+          "slug": "rooted",
+          "name": "Rooted",
+          "description": "Rooted designed a local food map connecting affordable produce, community kitchens and beginner-friendly cooking sessions.",
+          "callout": "Healthy choices need useful routes, not lectures.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Rooted mapping the food journey" },
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Rooted discussing its service idea" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Rooted showcase film" }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "riverside-sixth-form",
+      "name": "Riverside Sixth Form",
+      "shortName": "RSF",
+      "week": 6,
+      "location": "Yeovil",
+      "studentCount": 33,
+      "summary": "Riverside Sixth Form closed the six-week programme by looking ahead: new routes into work, stronger peer networks and confident public storytelling.",
+      "heroImage": "/figma-assets/raw-17.jpeg",
+      "teams": [
+        {
+          "slug": "next-move",
+          "name": "Next Move",
+          "description": "Next Move created a decision tool that helps students compare pathways through the things they value, not just job titles.",
+          "callout": "A useful choice begins with better questions.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Next Move gathering pathway feedback" },
+            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Next Move prototyping its decision tool" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Next Move showcase film" }
+          ]
+        },
+        {
+          "slug": "launch-pad",
+          "name": "Launch Pad",
+          "description": "Launch Pad designed a short accelerator that helps students test a side project with mentors, users and a tiny budget.",
+          "callout": "Start small enough to start now.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Launch Pad testing an early concept" },
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Launch Pad presenting its accelerator" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Launch Pad showcase film" }
+          ]
+        },
+        {
+          "slug": "young-futures",
+          "name": "Young Futures",
+          "description": "Young Futures created a content series showing honest, varied routes from education into meaningful work.",
+          "callout": "There is more than one good route forward.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Young Futures interviewing a mentor" },
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Young Futures planning its content series" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Young Futures showcase film" }
+          ]
+        },
+        {
+          "slug": "studio-six",
+          "name": "Studio Six",
+          "description": "Studio Six proposed a roaming creative studio that brings equipment, briefs and industry support directly into schools.",
+          "callout": "Opportunity travels further when the studio can move.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Studio Six researching mobile learning" },
+            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Studio Six sketching the mobile studio" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Studio Six showcase film" }
+          ]
+        },
+        {
+          "slug": "momentum",
+          "name": "Momentum",
+          "description": "Momentum developed a peer accountability format that turns personal goals into weekly group progress.",
+          "callout": "Progress is easier to see when someone sees it with you.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Momentum setting shared goals" },
+            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Momentum reflecting on feedback" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Momentum showcase film" }
+          ]
+        },
+        {
+          "slug": "upstream",
+          "name": "Upstream",
+          "description": "Upstream imagined a network of alumni micro-mentors who can answer one practical career question at a time.",
+          "callout": "One useful answer can unlock the next move.",
+          "slides": [
+            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Upstream presenting its mentor network" },
+            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Upstream building the service flow" },
+            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Upstream showcase film" }
+          ]
+        }
+      ]
+    }
+  ]
+}
