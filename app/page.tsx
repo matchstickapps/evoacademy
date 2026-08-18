@@ -190,6 +190,35 @@ export default function Home() {
           </div>
         </section>
 
+        <section aria-labelledby="showcase-heading" className={styles.showcaseIntro} id="showcase">
+          <div className={styles.showcaseInner}>
+            <div
+              aria-label="Placeholder for 2026 work experience programme photography"
+              className={styles.showcaseVisual}
+              role="img"
+            >
+              <span className={styles.showcasePlaceholderLabel}>Image placeholder</span>
+              <span aria-hidden="true" className={styles.showcaseYear}>
+                2026
+              </span>
+              <span aria-hidden="true" className={styles.showcasePlaceholderFrame} />
+            </div>
+
+            <div className={styles.showcaseCopy}>
+              <p className={styles.showcaseEyebrow}>Evo Academy · 2026</p>
+              <h2 id="showcase-heading">The 2026 Work Experience Programme</h2>
+              <p className={styles.showcaseDescription}>
+                Five hands-on days for young people to work with industry mentors, shape an idea and turn it into
+                something they can present, share and be proud of.
+              </p>
+              <a className={styles.showcaseCta} href="#programme">
+                2026 Showcase
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <VideoShowcase />
 
         <section aria-labelledby="programme-heading" className={styles.programme} id="programme">
