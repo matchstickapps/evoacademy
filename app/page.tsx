@@ -18,7 +18,7 @@ function Polaroid({ alt, className, objectPosition, src }: PolaroidProps) {
         alt={alt}
         fill
         loading="eager"
-        sizes="(max-width: 900px) 30vw, 22vw"
+        sizes="(max-width: 767px) 52vw, (max-width: 900px) 30vw, 22vw"
         src={src}
         style={{ objectPosition }}
       />
@@ -56,7 +56,7 @@ const galleryItems = [
 function GalleryCard({ alt, className = "", src }: { alt: string; className?: string; src: string }) {
   return (
     <figure className={`${styles.galleryCard} ${className}`}>
-      <Image alt={alt} fill loading="eager" sizes="25vw" src={asset(src)} />
+      <Image alt={alt} fill loading="eager" sizes="(max-width: 767px) 78vw, 25vw" src={asset(src)} />
     </figure>
   );
 }
@@ -222,7 +222,9 @@ export default function Home() {
             <span id="programme-heading">Title</span>
           </SectionTitle>
 
-          <div className={styles.gallery} id="gallery">
+          <p className={styles.galleryHint}>Swipe to explore</p>
+
+          <div aria-label="Programme gallery" className={styles.gallery} id="gallery" role="region" tabIndex={0}>
             <GalleryCard {...galleryItems[0]} className={styles.galleryTall} />
             <div className={styles.galleryColumn}>
               <GalleryCard {...galleryItems[1]} />

@@ -378,6 +378,10 @@
   width: 20.1%;
 }
 
+.galleryHint {
+  display: none;
+}
+
 .gallery {
   display: grid;
   filter: drop-shadow(0 min(0.208vw, 4px) min(0.52vw, 10px) rgb(0 0 0 / 0.5));
@@ -432,7 +436,7 @@
 .footer {
   background: #000;
   height: min(23.229167vw, 446px);
-  min-height: 93px;
+  min-height: 220px;
   position: relative;
   z-index: 2;
 }
@@ -450,14 +454,14 @@
 .socialLinks {
   align-items: flex-start;
   display: flex;
-  gap: min(0.625vw, 12px);
+  gap: clamp(10px, 0.625vw, 12px);
 }
 
 .socialLinks a {
   display: block;
-  height: min(1.25vw, 24px);
+  height: clamp(20px, 1.25vw, 24px);
   transition: opacity 160ms ease, transform 160ms ease;
-  width: min(1.25vw, 24px);
+  width: clamp(20px, 1.25vw, 24px);
 }
 
 .socialLinks img {
@@ -475,15 +479,15 @@
 .footerColumn {
   display: flex;
   flex-direction: column;
-  font-size: min(0.729167vw, 14px);
-  gap: min(0.625vw, 12px);
+  font-size: clamp(12px, 0.729167vw, 14px);
+  gap: clamp(8px, 0.625vw, 12px);
   line-height: 1.25;
 }
 
 .footerColumn h3 {
-  font-size: min(0.833333vw, 16px);
+  font-size: clamp(14px, 0.833333vw, 16px);
   font-weight: 650;
-  margin: 0 0 min(0.416667vw, 8px);
+  margin: 0 0 clamp(5px, 0.416667vw, 8px);
 }
 
 .footerColumn a {
@@ -521,12 +525,336 @@
   }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 767px) {
+  .canvas::before {
+    background-size: 680px auto;
+    opacity: 0.27;
+  }
+
+  .hero {
+    height: clamp(1060px, 290vw, 1190px);
+    min-height: 0;
+  }
+
+  .header {
+    gap: clamp(14px, 4vw, 24px);
+    height: 58px;
+    left: 18px;
+    top: 16px;
+  }
+
+  .evoLogo {
+    height: 50px;
+    width: 42px;
+  }
+
+  .ffaLogo {
+    height: 29px;
+    width: 126px;
+  }
+
+  .clarksLogo {
+    height: 24px;
+    width: 90px;
+  }
+
+  .heroRibbon {
+    display: none;
+  }
+
+  .heroOrbit {
+    left: -240px;
+    opacity: 0.35;
+    top: 265px;
+    transform: rotate(105deg);
+    width: 430px;
+  }
+
+  .heroCopy {
+    left: 22px;
+    top: 122px;
+    width: calc(100% - 44px);
+  }
+
+  .heroCopy h1 {
+    font-size: clamp(3.75rem, 18.8vw, 5rem);
+    letter-spacing: -0.055em;
+    line-height: 0.9;
+  }
+
+  .heroUnderline {
+    margin-top: 8px;
+    max-width: 520px;
+  }
+
+  .heroSubtitle {
+    font-size: clamp(1.55rem, 7.1vw, 2rem);
+    left: 23px;
+    line-height: 1.08;
+    top: 365px;
+    width: min(86%, 430px);
+  }
+
+  .polaroid {
+    box-shadow: 0 12px 30px rgb(0 0 0 / 0.32);
+    padding: 8px;
+  }
+
+  .polaroid img {
+    padding: 8px;
+  }
+
+  .photoTeam {
+    left: 6vw;
+    top: 500px;
+    transform: rotate(-6deg);
+    width: clamp(150px, 44vw, 260px);
+  }
+
+  .photoSpeaker {
+    left: auto;
+    right: 4vw;
+    top: 478px;
+    transform: rotate(7deg);
+    width: clamp(120px, 36vw, 220px);
+  }
+
+  .photoLaptop {
+    left: auto;
+    right: 5vw;
+    top: 690px;
+    transform: rotate(5deg);
+    width: clamp(150px, 44vw, 260px);
+  }
+
+  .photoSketch {
+    left: 4vw;
+    top: 720px;
+    transform: rotate(-4deg);
+    width: clamp(170px, 50vw, 280px);
+  }
+
+  .starsSticker {
+    left: auto;
+    right: 10px;
+    top: 395px;
+    transform: rotate(8deg);
+    width: clamp(86px, 25vw, 120px);
+  }
+
+  .chatbotSticker {
+    left: 12vw;
+    top: 890px;
+    transform: rotate(-10deg);
+    width: clamp(76px, 22vw, 106px);
+  }
+
+  .sectionTitle h2 {
+    font-size: clamp(3.25rem, 15vw, 4.5rem);
+    line-height: 0.92;
+  }
+
+  .sectionUnderline {
+    margin-top: 5px;
+  }
+
+  .whyTitle {
+    bottom: 54px;
+    left: 50%;
+    top: auto;
+    transform: translateX(-50%);
+    width: clamp(160px, 46vw, 220px);
+  }
+
+  .videoSection {
+    height: clamp(230px, 68vw, 300px);
+    min-height: 0;
+  }
+
+  .videoPoster {
+    object-position: center;
+  }
+
+  .playButton {
+    height: 66px;
+    width: 66px;
+  }
+
+  .closeVideo {
+    font-size: 30px;
+    height: 48px;
+    right: 16px;
+    top: 16px;
+    width: 48px;
+  }
+
+  .programme {
+    height: 990px;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .programmeBackground {
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .tealSwoosh {
+    left: -310px;
+    top: 190px;
+    width: 590px;
+  }
+
+  .computerSticker {
+    left: 18px;
+    top: -58px;
+    transform: rotate(-10deg);
+    width: 112px;
+  }
+
+  .programmeTitle {
+    left: 50%;
+    top: 82px;
+    transform: translateX(-50%);
+    width: clamp(170px, 48vw, 230px);
+  }
+
+  .galleryHint {
+    color: rgb(255 255 255 / 0.76);
+    display: block;
+    font-family: var(--font-accent), sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin: 0;
+    position: absolute;
+    right: 24px;
+    text-transform: uppercase;
+    top: 178px;
+    z-index: 6;
+  }
+
+  .gallery {
+    -webkit-overflow-scrolling: touch;
+    display: flex;
+    filter: drop-shadow(0 10px 20px rgb(0 0 0 / 0.34));
+    gap: 16px;
+    height: 540px;
+    left: 0;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    padding: 0 24px 26px;
+    scroll-padding-inline: 24px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    top: 220px;
+    width: 100%;
+  }
+
+  .gallery::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gallery > .galleryCard,
+  .galleryColumn {
+    flex: 0 0 min(78vw, 430px);
+    height: 100%;
+    scroll-snap-align: start;
+  }
+
+  .galleryColumn {
+    display: grid;
+    gap: 14px;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+  }
+
+  .galleryCard {
+    border-radius: 18px;
+  }
+
+  .imageSticker {
+    bottom: 38px;
+    right: 24px;
+    width: 112px;
+  }
+
+  .footer {
+    height: auto;
+    min-height: 610px;
+    padding: 84px 24px 48px;
+  }
+
+  .footerContent {
+    display: grid;
+    gap: 42px 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    left: auto;
+    position: relative;
+    top: auto;
+    width: 100%;
+  }
+
+  .socialLinks {
+    gap: 18px;
+    grid-column: 1 / -1;
+  }
+
+  .socialLinks a {
+    height: 30px;
+    width: 30px;
+  }
+
   .footerColumn {
-    gap: 2px;
+    font-size: 16px;
+    gap: 13px;
+    line-height: 1.35;
   }
 
   .footerColumn h3 {
-    margin-bottom: 2px;
+    font-size: 21px;
+    margin: 0 0 5px;
+  }
+
+  .footerColumn:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footerColumn a {
+    min-height: 24px;
+  }
+}
+
+@media (max-width: 360px) {
+  .header {
+    gap: 12px;
+    left: 14px;
+  }
+
+  .evoLogo {
+    height: 46px;
+    width: 38px;
+  }
+
+  .ffaLogo {
+    height: 26px;
+    width: 113px;
+  }
+
+  .clarksLogo {
+    height: 21px;
+    width: 79px;
+  }
+
+  .heroCopy {
+    left: 18px;
+    width: calc(100% - 36px);
+  }
+
+  .heroSubtitle {
+    left: 19px;
+  }
+
+  .footer {
+    padding-inline: 20px;
   }
 }
