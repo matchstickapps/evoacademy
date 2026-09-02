@@ -126,8 +126,7 @@
 
 .overviewEyebrow,
 .schoolWeek,
-.teamBreadcrumb,
-.storyEyebrow {
+.teamBreadcrumb {
   color: var(--teal);
   font-family: var(--font-accent), sans-serif;
   font-size: clamp(14px, 1.04vw, 20px);
@@ -215,8 +214,7 @@
   padding: clamp(80px, 7vw, 134px) clamp(34px, 6.1vw, 117px);
 }
 
-.programmeOverview h2,
-.storySection h2 {
+.programmeOverview h2 {
   font-family: var(--font-display), sans-serif;
   font-size: clamp(58px, 6vw, 115px);
   font-weight: 780;
@@ -778,40 +776,51 @@
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.16em;
-  margin: 13px 0 0;
+  grid-column: 2;
+  margin: 0;
   text-align: center;
 }
 
-.storySection {
-  background: var(--electric-blue);
-  position: relative;
-}
-
-.storySection .sectionInner {
+.sliderMeta {
   align-items: center;
   display: grid;
-  gap: clamp(60px, 8vw, 154px);
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  min-height: clamp(620px, 49vw, 940px);
-  padding: clamp(90px, 8vw, 154px) clamp(34px, 9vw, 173px);
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  margin-top: 14px;
+  min-height: 52px;
 }
 
-.storyDescription {
-  font-size: clamp(20px, 1.55vw, 30px);
-  line-height: 1.45;
-  margin: 32px 0 0;
+.presentationLink {
+  align-items: center;
+  background: var(--teal);
+  border: 2px solid var(--teal);
+  color: var(--deep-blue);
+  display: inline-flex;
+  font-family: var(--font-accent), sans-serif;
+  font-size: clamp(12px, 0.82vw, 15px);
+  font-weight: 800;
+  gap: 12px;
+  grid-column: 3;
+  justify-self: end;
+  letter-spacing: 0.04em;
+  min-height: 48px;
+  padding: 10px 16px 10px 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 160ms ease, box-shadow 160ms ease, color 160ms ease, transform 160ms ease;
 }
 
-.teamCallout {
-  border-left: clamp(8px, 0.65vw, 12px) solid var(--teal);
+.presentationLink:hover,
+.presentationLink:focus-visible {
+  background: var(--magenta);
+  border-color: var(--magenta);
   color: #fff;
-  font-family: var(--font-display), sans-serif;
-  font-size: clamp(42px, 4.1vw, 79px);
-  font-weight: 740;
-  letter-spacing: -0.045em;
-  line-height: 0.98;
-  margin: 0;
-  padding-left: clamp(26px, 3vw, 58px);
+  box-shadow: 5px 5px 0 var(--teal);
+  transform: translate(-2px, -2px);
+}
+
+.presentationLinkArrow {
+  font-size: 22px;
+  line-height: 1;
 }
 
 .otherTeams {
@@ -1030,8 +1039,7 @@
   }
 
   .programmeOverview .sectionInner,
-  .schoolIntroduction .sectionInner,
-  .storySection .sectionInner {
+  .schoolIntroduction .sectionInner {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1040,8 +1048,7 @@
     padding: 68px 20px 72px;
   }
 
-  .programmeOverview h2,
-  .storySection h2 {
+  .programmeOverview h2 {
     font-size: 48px;
   }
 
@@ -1219,18 +1226,20 @@
     width: 13px;
   }
 
-  .storySection .sectionInner {
-    gap: 56px;
-    min-height: 0;
-    padding: 78px 20px 86px;
+  .sliderMeta {
+    gap: 18px;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    margin-top: 16px;
   }
 
-  .storyDescription {
-    font-size: 18px;
+  .sliderStatus,
+  .presentationLink {
+    grid-column: 1;
   }
 
-  .teamCallout {
-    font-size: 42px;
+  .presentationLink {
+    justify-self: center;
   }
 
   .otherTeamsGrid {

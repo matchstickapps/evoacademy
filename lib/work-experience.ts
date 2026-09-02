@@ -19,6 +19,7 @@ export type Team = {
   name: string;
   description: string;
   callout: string;
+  presentationUrl?: string;
   slides: MediaSlide[];
 };
 
@@ -40,7 +41,7 @@ export type WorkExperienceProgramme = {
   description: string;
   duration: string;
   schoolCount: number;
-  teamCount: number;
+  studentCount: number;
   schools: School[];
 };
 

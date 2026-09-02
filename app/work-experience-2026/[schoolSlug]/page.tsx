@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: SchoolPageProps): Promise<Met
   return school
     ? {
         title: `${school.name} | Work Experience 2026`,
-        description: `Meet the six teams from the ${school.name} work experience week at Evo Academy.`,
+        description: `Meet the ${school.teams.length} teams from the ${school.name} work experience week at Evo Academy.`,
       }
     : {};
 }
@@ -86,8 +86,8 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
               <strong>Inside week {school.week}</strong>
               <p>{school.summary}</p>
               <p>
-                Across five focused days, six teams moved from first observations to a finished story, prototype and
-                presentation.
+                Across five focused days, {school.teams.length} teams moved from first observations to a finished
+                story, prototype and presentation.
               </p>
             </div>
           </div>

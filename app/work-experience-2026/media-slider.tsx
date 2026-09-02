@@ -5,7 +5,13 @@ import { useState } from "react";
 import type { MediaSlide } from "@/lib/work-experience";
 import styles from "./work-experience.module.css";
 
-export default function MediaSlider({ slides, teamName }: { slides: MediaSlide[]; teamName: string }) {
+type MediaSliderProps = {
+  presentationUrl?: string;
+  slides: MediaSlide[];
+  teamName: string;
+};
+
+export default function MediaSlider({ presentationUrl, slides, teamName }: MediaSliderProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
   const showSlide = (index: number) => {
@@ -74,9 +80,24 @@ export default function MediaSlider({ slides, teamName }: { slides: MediaSlide[]
           />
         ))}
       </div>
-      <p aria-live="polite" className={styles.sliderStatus}>
-        {String(activeIndex + 1).padStart(2, "0")} / {String(slides.length).padStart(2, "0")}
-      </p>
+      <div className={styles.sliderMeta}>
+        <p aria-live="polite" className={styles.sliderStatus}>
+          {String(activeIndex + 1).padStart(2, "0")} / {String(slides.length).padStart(2, "0")}
+        </p>
+        {presentationUrl ? (
+          <a
+            className={styles.presentationLink}
+            href={presentationUrl}
+            rel="noreferrer"
+            target="_blank"
+          >
+            <span>View/Download presentation</span>
+            <span aria-hidden="true" className={styles.presentationLinkArrow}>
+              ↗
+            </span>
+          </a>
+        ) : null}
+      </div>
     </div>
   );
 }

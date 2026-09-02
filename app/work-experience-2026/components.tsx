@@ -80,7 +80,7 @@ export function SchoolCard({ school }: { school: School }) {
         <p>Week {school.week}</p>
         <h3>{school.name}</h3>
         <span>
-          {school.studentCount} students · 6 teams
+          {school.studentCount} students · {school.teams.length} teams
         </span>
       </div>
       <span aria-hidden="true" className={styles.cardArrow}>

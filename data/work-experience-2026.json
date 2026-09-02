@@ -1,475 +1,3585 @@
 {
   "year": 2026,
   "name": "Work Experience 2026",
-  "description": "Six weeks of practical creative work experience, bringing one school into the studio each week. Every cohort works in six small teams to research, design, build and present an original response to a live brief.",
+  "description": "Six weeks of practical creative work experience, bringing one school into the studio each week. Every cohort works in five or six small teams to research, design, build and present an original response to a live brief.",
   "duration": "6 weeks",
   "schoolCount": 6,
-  "teamCount": 36,
+  "studentCount": 200,
   "schools": [
     {
-      "slug": "bishop-foxs",
-      "name": "Bishop Fox’s",
-      "shortName": "BFX",
+      "slug": "whitestone-school",
+      "name": "Whitestone School",
+      "shortName": "WHS",
       "week": 1,
       "location": "Taunton",
       "studentCount": 26,
-      "summary": "Bishop Fox’s opened the programme with a week focused on identity, product storytelling and ideas that make everyday movement feel more inclusive.",
+      "summary": "Whitestone School joined Evo Academy for week 1, working in 5 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-07.jpeg",
       "teams": [
         {
-          "slug": "spark-studio",
-          "name": "Spark Studio",
-          "description": "Spark Studio designed a campaign that helps first-time creators turn an initial sketch into a confident public pitch.",
-          "callout": "Small ideas become powerful when everyone gets a hand in shaping them.",
+          "slug": "rewind",
+          "name": "Rewind",
+          "description": "Rewind presented its response to the live brief during Whitestone School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Spark Studio collaborating around a laptop" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Early trainer concepts sketched by Spark Studio" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Spark Studio showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-01.png",
+              "alt": "Rewind presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-02.png",
+              "alt": "Rewind presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-03.png",
+              "alt": "Rewind presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-04.png",
+              "alt": "Rewind presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-05.png",
+              "alt": "Rewind presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-06.png",
+              "alt": "Rewind presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-07.png",
+              "alt": "Rewind presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-08.png",
+              "alt": "Rewind presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-09.png",
+              "alt": "Rewind presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-10.png",
+              "alt": "Rewind presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-11.png",
+              "alt": "Rewind presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-12.png",
+              "alt": "Rewind presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-13.png",
+              "alt": "Rewind presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-14.png",
+              "alt": "Rewind presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-15.png",
+              "alt": "Rewind presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-16.png",
+              "alt": "Rewind presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t1/slide-17.png",
+              "alt": "Rewind presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "sole-story",
-          "name": "Sole Story",
-          "description": "Sole Story explored how footwear can carry personal memories, using interviews and visual research to shape a limited-edition concept.",
-          "callout": "Every step leaves a story worth sharing.",
+          "slug": "clarks-widen",
+          "name": "Clarks Widen",
+          "description": "Clarks Widen presented its response to the live brief during Whitestone School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Sole Story footwear concept sketch" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Sole Story building its final presentation" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Sole Story showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-01.png",
+              "alt": "Clarks Widen presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-02.png",
+              "alt": "Clarks Widen presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-03.png",
+              "alt": "Clarks Widen presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-04.png",
+              "alt": "Clarks Widen presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-05.png",
+              "alt": "Clarks Widen presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-06.png",
+              "alt": "Clarks Widen presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-07.png",
+              "alt": "Clarks Widen presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-08.png",
+              "alt": "Clarks Widen presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-09.png",
+              "alt": "Clarks Widen presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-10.png",
+              "alt": "Clarks Widen presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-11.png",
+              "alt": "Clarks Widen presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-12.png",
+              "alt": "Clarks Widen presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-13.png",
+              "alt": "Clarks Widen presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-14.png",
+              "alt": "Clarks Widen presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-15.png",
+              "alt": "Clarks Widen presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-16.png",
+              "alt": "Clarks Widen presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-17.png",
+              "alt": "Clarks Widen presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t2/slide-18.png",
+              "alt": "Clarks Widen presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "rewear-lab",
-          "name": "Rewear Lab",
-          "description": "Rewear Lab created a circular design service that gives well-loved shoes a second life through repair, swaps and customisation.",
-          "callout": "The most sustainable product is the one people want to keep.",
+          "slug": "cova",
+          "name": "Cova",
+          "description": "Cova presented its response to the live brief during Whitestone School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Rewear Lab researching circular design" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Rewear Lab reviewing its service concept" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Rewear Lab showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-01.png",
+              "alt": "Cova presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-02.png",
+              "alt": "Cova presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-03.png",
+              "alt": "Cova presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-04.png",
+              "alt": "Cova presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-05.png",
+              "alt": "Cova presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-06.png",
+              "alt": "Cova presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-07.png",
+              "alt": "Cova presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-08.png",
+              "alt": "Cova presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-09.png",
+              "alt": "Cova presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-10.png",
+              "alt": "Cova presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-11.png",
+              "alt": "Cova presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-12.png",
+              "alt": "Cova presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t3/slide-13.png",
+              "alt": "Cova presentation slide 13"
+            }
           ]
         },
         {
-          "slug": "step-forward",
-          "name": "Step Forward",
-          "description": "Step Forward imagined a mentoring platform that connects young people with local creative and digital careers.",
-          "callout": "Confidence grows when the next step is visible.",
+          "slug": "golden-boot",
+          "name": "Golden Boot",
+          "description": "Golden Boot presented its response to the live brief during Whitestone School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Step Forward presenting an early idea" },
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Step Forward listening during feedback" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Step Forward showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-01.png",
+              "alt": "Golden Boot presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-02.png",
+              "alt": "Golden Boot presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-03.png",
+              "alt": "Golden Boot presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-04.png",
+              "alt": "Golden Boot presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-05.png",
+              "alt": "Golden Boot presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-06.png",
+              "alt": "Golden Boot presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-07.png",
+              "alt": "Golden Boot presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-08.png",
+              "alt": "Golden Boot presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-09.png",
+              "alt": "Golden Boot presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-10.png",
+              "alt": "Golden Boot presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-11.png",
+              "alt": "Golden Boot presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-12.png",
+              "alt": "Golden Boot presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-13.png",
+              "alt": "Golden Boot presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-14.png",
+              "alt": "Golden Boot presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-15.png",
+              "alt": "Golden Boot presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-16.png",
+              "alt": "Golden Boot presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-17.png",
+              "alt": "Golden Boot presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-18.png",
+              "alt": "Golden Boot presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t4/slide-19.png",
+              "alt": "Golden Boot presentation slide 19"
+            }
           ]
         },
         {
-          "slug": "fresh-tracks",
-          "name": "Fresh Tracks",
-          "description": "Fresh Tracks developed a youth-led launch plan for a colourful everyday trainer made for movement and self-expression.",
-          "callout": "Design for the life people actually live.",
+          "slug": "clarks-clouds",
+          "name": "Clarks Clouds",
+          "description": "Clarks Clouds presented its response to the live brief during Whitestone School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Fresh Tracks discussing the live brief" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Fresh Tracks refining its campaign deck" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Fresh Tracks showcase film" }
-          ]
-        },
-        {
-          "slug": "loop-collective",
-          "name": "Loop Collective",
-          "description": "Loop Collective built a community activation that turns unused retail space into a place to learn, make and exchange skills.",
-          "callout": "A good space gives something back to its community.",
-          "slides": [
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Loop Collective reviewing a shared idea" },
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Loop Collective working together" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Loop Collective showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-01.png",
+              "alt": "Clarks Clouds presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-02.png",
+              "alt": "Clarks Clouds presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-03.png",
+              "alt": "Clarks Clouds presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-04.png",
+              "alt": "Clarks Clouds presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-05.png",
+              "alt": "Clarks Clouds presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-06.png",
+              "alt": "Clarks Clouds presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-07.png",
+              "alt": "Clarks Clouds presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-08.png",
+              "alt": "Clarks Clouds presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-09.png",
+              "alt": "Clarks Clouds presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-10.png",
+              "alt": "Clarks Clouds presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-11.png",
+              "alt": "Clarks Clouds presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-12.png",
+              "alt": "Clarks Clouds presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-13.png",
+              "alt": "Clarks Clouds presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-14.png",
+              "alt": "Clarks Clouds presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-15.png",
+              "alt": "Clarks Clouds presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-16.png",
+              "alt": "Clarks Clouds presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-17.png",
+              "alt": "Clarks Clouds presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w1t5/slide-18.png",
+              "alt": "Clarks Clouds presentation slide 18"
+            }
           ]
         }
       ]
     },
     {
-      "slug": "northbridge-academy",
-      "name": "Northbridge Academy",
-      "shortName": "NBA",
+      "slug": "crispin",
+      "name": "Crispin",
+      "shortName": "CRP",
       "week": 2,
       "location": "Bristol",
       "studentCount": 31,
-      "summary": "Northbridge Academy explored digital belonging and developed products, services and campaigns designed to make technology feel more human.",
+      "summary": "Crispin joined Evo Academy for week 2, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-11.jpeg",
       "teams": [
         {
-          "slug": "pixel-north",
-          "name": "Pixel North",
-          "description": "Pixel North created a visual identity for a youth technology festival built around experimentation and open access.",
-          "callout": "Technology feels exciting when everyone is invited in.",
+          "slug": "super-step",
+          "name": "Super Step",
+          "description": "Super Step presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Pixel North presenting its festival idea" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Pixel North designing its visual identity" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Pixel North showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-01.png",
+              "alt": "Super Step presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-02.png",
+              "alt": "Super Step presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-03.png",
+              "alt": "Super Step presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-04.png",
+              "alt": "Super Step presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-05.png",
+              "alt": "Super Step presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-06.png",
+              "alt": "Super Step presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-07.png",
+              "alt": "Super Step presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-08.png",
+              "alt": "Super Step presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-09.png",
+              "alt": "Super Step presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-10.png",
+              "alt": "Super Step presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-11.png",
+              "alt": "Super Step presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-12.png",
+              "alt": "Super Step presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-13.png",
+              "alt": "Super Step presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-14.png",
+              "alt": "Super Step presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-15.png",
+              "alt": "Super Step presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-16.png",
+              "alt": "Super Step presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-17.png",
+              "alt": "Super Step presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t1/slide-18.png",
+              "alt": "Super Step presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "open-door",
-          "name": "Open Door",
-          "description": "Open Door designed a welcoming digital guide that helps students find clubs, support and new communities at school.",
-          "callout": "Belonging begins with one clear invitation.",
+          "slug": "was",
+          "name": "WAS",
+          "description": "WAS presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Open Door gathering student feedback" },
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Open Door prototyping its digital guide" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Open Door showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-01.png",
+              "alt": "WAS presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-02.png",
+              "alt": "WAS presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-03.png",
+              "alt": "WAS presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-04.png",
+              "alt": "WAS presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-05.png",
+              "alt": "WAS presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-06.png",
+              "alt": "WAS presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-07.png",
+              "alt": "WAS presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-08.png",
+              "alt": "WAS presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-09.png",
+              "alt": "WAS presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-10.png",
+              "alt": "WAS presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-11.png",
+              "alt": "WAS presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-12.png",
+              "alt": "WAS presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-13.png",
+              "alt": "WAS presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-14.png",
+              "alt": "WAS presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-15.png",
+              "alt": "WAS presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-16.png",
+              "alt": "WAS presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t2/slide-17.png",
+              "alt": "WAS presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "bright-byte",
-          "name": "Bright Byte",
-          "description": "Bright Byte proposed bite-sized creative technology lessons led by young people and shared across local schools.",
-          "callout": "The best way to learn something is to teach it forward.",
+          "slug": "flex-ex",
+          "name": "Flex-Ex",
+          "description": "Flex-Ex presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Bright Byte collaborating on lesson ideas" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Bright Byte testing a workshop format" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Bright Byte showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-01.png",
+              "alt": "Flex-Ex presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-02.png",
+              "alt": "Flex-Ex presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-03.png",
+              "alt": "Flex-Ex presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-04.png",
+              "alt": "Flex-Ex presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-05.png",
+              "alt": "Flex-Ex presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-06.png",
+              "alt": "Flex-Ex presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-07.png",
+              "alt": "Flex-Ex presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-08.png",
+              "alt": "Flex-Ex presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-09.png",
+              "alt": "Flex-Ex presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-10.png",
+              "alt": "Flex-Ex presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-11.png",
+              "alt": "Flex-Ex presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-12.png",
+              "alt": "Flex-Ex presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-13.png",
+              "alt": "Flex-Ex presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-14.png",
+              "alt": "Flex-Ex presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-15.png",
+              "alt": "Flex-Ex presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-16.png",
+              "alt": "Flex-Ex presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-17.png",
+              "alt": "Flex-Ex presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t3/slide-18.png",
+              "alt": "Flex-Ex presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "signal-studio",
-          "name": "Signal Studio",
-          "description": "Signal Studio developed a positive social campaign that helps teenagers recognise and manage digital overload.",
-          "callout": "Attention is valuable—design should respect it.",
+          "slug": "trackstar",
+          "name": "Trackstar",
+          "description": "Trackstar presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Signal Studio discussing digital wellbeing" },
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Signal Studio sharing its campaign" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Signal Studio showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-01.png",
+              "alt": "Trackstar presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-02.png",
+              "alt": "Trackstar presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-03.png",
+              "alt": "Trackstar presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-04.png",
+              "alt": "Trackstar presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-05.png",
+              "alt": "Trackstar presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-06.png",
+              "alt": "Trackstar presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-07.png",
+              "alt": "Trackstar presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-08.png",
+              "alt": "Trackstar presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-09.png",
+              "alt": "Trackstar presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-10.png",
+              "alt": "Trackstar presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-11.png",
+              "alt": "Trackstar presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-12.png",
+              "alt": "Trackstar presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-13.png",
+              "alt": "Trackstar presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-14.png",
+              "alt": "Trackstar presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-15.png",
+              "alt": "Trackstar presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-16.png",
+              "alt": "Trackstar presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-17.png",
+              "alt": "Trackstar presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-18.png",
+              "alt": "Trackstar presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-19.png",
+              "alt": "Trackstar presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-20.png",
+              "alt": "Trackstar presentation slide 20"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-21.png",
+              "alt": "Trackstar presentation slide 21"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-22.png",
+              "alt": "Trackstar presentation slide 22"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-23.png",
+              "alt": "Trackstar presentation slide 23"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-24.png",
+              "alt": "Trackstar presentation slide 24"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-25.png",
+              "alt": "Trackstar presentation slide 25"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-26.png",
+              "alt": "Trackstar presentation slide 26"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-27.png",
+              "alt": "Trackstar presentation slide 27"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-28.png",
+              "alt": "Trackstar presentation slide 28"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-29.png",
+              "alt": "Trackstar presentation slide 29"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-30.png",
+              "alt": "Trackstar presentation slide 30"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-31.png",
+              "alt": "Trackstar presentation slide 31"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t4/slide-32.png",
+              "alt": "Trackstar presentation slide 32"
+            }
           ]
         },
         {
-          "slug": "green-screen",
-          "name": "Green Screen",
-          "description": "Green Screen imagined a transparent labelling system that makes the environmental impact of digital services easier to understand.",
-          "callout": "Invisible impact still deserves a visible measure.",
+          "slug": "meridian",
+          "name": "Meridian",
+          "description": "Meridian presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Green Screen researching digital impact" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Green Screen sketching its label system" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Green Screen showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-01.png",
+              "alt": "Meridian presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-02.png",
+              "alt": "Meridian presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-03.png",
+              "alt": "Meridian presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-04.png",
+              "alt": "Meridian presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-05.png",
+              "alt": "Meridian presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-06.png",
+              "alt": "Meridian presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-07.png",
+              "alt": "Meridian presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-08.png",
+              "alt": "Meridian presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-09.png",
+              "alt": "Meridian presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-10.png",
+              "alt": "Meridian presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-11.png",
+              "alt": "Meridian presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-12.png",
+              "alt": "Meridian presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-13.png",
+              "alt": "Meridian presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-14.png",
+              "alt": "Meridian presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-15.png",
+              "alt": "Meridian presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-16.png",
+              "alt": "Meridian presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-17.png",
+              "alt": "Meridian presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-18.png",
+              "alt": "Meridian presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-19.png",
+              "alt": "Meridian presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-20.png",
+              "alt": "Meridian presentation slide 20"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t5/slide-21.png",
+              "alt": "Meridian presentation slide 21"
+            }
           ]
         },
         {
-          "slug": "shift-lab",
-          "name": "Shift Lab",
-          "description": "Shift Lab designed a careers challenge that lets students try short, realistic tasks from six different industries.",
-          "callout": "Trying the work makes the future feel real.",
+          "slug": "evora",
+          "name": "Evora",
+          "description": "Evora presented its response to the live brief during Crispin's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Shift Lab developing its challenge" },
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Shift Lab reviewing mentor feedback" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Shift Lab showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-01.png",
+              "alt": "Evora presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-02.png",
+              "alt": "Evora presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-03.png",
+              "alt": "Evora presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-04.png",
+              "alt": "Evora presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-05.png",
+              "alt": "Evora presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-06.png",
+              "alt": "Evora presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-07.png",
+              "alt": "Evora presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-08.png",
+              "alt": "Evora presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-09.png",
+              "alt": "Evora presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-10.png",
+              "alt": "Evora presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-11.png",
+              "alt": "Evora presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-12.png",
+              "alt": "Evora presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-13.png",
+              "alt": "Evora presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-14.png",
+              "alt": "Evora presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-15.png",
+              "alt": "Evora presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-16.png",
+              "alt": "Evora presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-17.png",
+              "alt": "Evora presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w2t6/slide-18.png",
+              "alt": "Evora presentation slide 18"
+            }
           ]
         }
       ]
     },
     {
-      "slug": "harbour-view-college",
-      "name": "Harbour View College",
-      "shortName": "HVC",
+      "slug": "westfield",
+      "name": "Westfield",
+      "shortName": "WFD",
       "week": 3,
       "location": "Weston-super-Mare",
       "studentCount": 28,
-      "summary": "Harbour View College tackled coastal challenges, combining community research with energetic brand, service and product thinking.",
+      "summary": "Westfield joined Evo Academy for week 3, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-14.jpeg",
       "teams": [
         {
-          "slug": "harbour-makers",
-          "name": "Harbour Makers",
-          "description": "Harbour Makers proposed a seasonal makers market that gives young creatives a low-risk place to test and sell ideas.",
-          "callout": "A first customer can change the direction of an idea.",
+          "slug": "slip-clip",
+          "name": "Slip Clip",
+          "description": "Slip Clip presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Harbour Makers pitching the market" },
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Harbour Makers collaborating" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Harbour Makers showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-01.png",
+              "alt": "Slip Clip presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-02.png",
+              "alt": "Slip Clip presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-03.png",
+              "alt": "Slip Clip presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-04.png",
+              "alt": "Slip Clip presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-05.png",
+              "alt": "Slip Clip presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-06.png",
+              "alt": "Slip Clip presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-07.png",
+              "alt": "Slip Clip presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-08.png",
+              "alt": "Slip Clip presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-09.png",
+              "alt": "Slip Clip presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-10.png",
+              "alt": "Slip Clip presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-11.png",
+              "alt": "Slip Clip presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-12.png",
+              "alt": "Slip Clip presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-13.png",
+              "alt": "Slip Clip presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-14.png",
+              "alt": "Slip Clip presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-15.png",
+              "alt": "Slip Clip presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-16.png",
+              "alt": "Slip Clip presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t1/slide-17.png",
+              "alt": "Slip Clip presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "tide-turners",
-          "name": "Tide Turners",
-          "description": "Tide Turners designed an upbeat behaviour-change campaign that makes beach cleaning social, visible and rewarding.",
-          "callout": "Many small actions can turn a whole tide.",
+          "slug": "dreamers",
+          "name": "Dreamers",
+          "description": "Dreamers presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Tide Turners shaping its campaign" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Tide Turners reviewing final ideas" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Tide Turners showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-01.png",
+              "alt": "Dreamers presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-02.png",
+              "alt": "Dreamers presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-03.png",
+              "alt": "Dreamers presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-04.png",
+              "alt": "Dreamers presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-05.png",
+              "alt": "Dreamers presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-06.png",
+              "alt": "Dreamers presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-07.png",
+              "alt": "Dreamers presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-08.png",
+              "alt": "Dreamers presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-09.png",
+              "alt": "Dreamers presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-10.png",
+              "alt": "Dreamers presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-11.png",
+              "alt": "Dreamers presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-12.png",
+              "alt": "Dreamers presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-13.png",
+              "alt": "Dreamers presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-14.png",
+              "alt": "Dreamers presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-15.png",
+              "alt": "Dreamers presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-16.png",
+              "alt": "Dreamers presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-17.png",
+              "alt": "Dreamers presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-18.png",
+              "alt": "Dreamers presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-19.png",
+              "alt": "Dreamers presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-20.png",
+              "alt": "Dreamers presentation slide 20"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-21.png",
+              "alt": "Dreamers presentation slide 21"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-22.png",
+              "alt": "Dreamers presentation slide 22"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-23.png",
+              "alt": "Dreamers presentation slide 23"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-24.png",
+              "alt": "Dreamers presentation slide 24"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t2/slide-25.png",
+              "alt": "Dreamers presentation slide 25"
+            }
           ]
         },
         {
-          "slug": "waveform",
-          "name": "Waveform",
-          "description": "Waveform created a platform for local musicians to share rehearsal space, find collaborators and reach new audiences.",
-          "callout": "Creative scenes grow when people can find each other.",
+          "slug": "oakridge",
+          "name": "Oakridge",
+          "description": "Oakridge presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Waveform listening to peer feedback" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Waveform designing its platform" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Waveform showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-01.png",
+              "alt": "Oakridge presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-02.png",
+              "alt": "Oakridge presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-03.png",
+              "alt": "Oakridge presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-04.png",
+              "alt": "Oakridge presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-05.png",
+              "alt": "Oakridge presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-06.png",
+              "alt": "Oakridge presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-07.png",
+              "alt": "Oakridge presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-08.png",
+              "alt": "Oakridge presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-09.png",
+              "alt": "Oakridge presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-10.png",
+              "alt": "Oakridge presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-11.png",
+              "alt": "Oakridge presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-12.png",
+              "alt": "Oakridge presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-13.png",
+              "alt": "Oakridge presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-14.png",
+              "alt": "Oakridge presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-15.png",
+              "alt": "Oakridge presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-16.png",
+              "alt": "Oakridge presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t3/slide-17.png",
+              "alt": "Oakridge presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "blue-loop",
-          "name": "Blue Loop",
-          "description": "Blue Loop developed a refill-and-return system for independent food businesses along the seafront.",
-          "callout": "Convenience and circularity should work together.",
+          "slug": "vyre",
+          "name": "VYRE",
+          "description": "VYRE presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Blue Loop researching refill services" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Blue Loop sketching its return system" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Blue Loop showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-01.png",
+              "alt": "VYRE presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-02.png",
+              "alt": "VYRE presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-03.png",
+              "alt": "VYRE presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-04.png",
+              "alt": "VYRE presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-05.png",
+              "alt": "VYRE presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-06.png",
+              "alt": "VYRE presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-07.png",
+              "alt": "VYRE presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-08.png",
+              "alt": "VYRE presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-09.png",
+              "alt": "VYRE presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-10.png",
+              "alt": "VYRE presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-11.png",
+              "alt": "VYRE presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-12.png",
+              "alt": "VYRE presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-13.png",
+              "alt": "VYRE presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-14.png",
+              "alt": "VYRE presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-15.png",
+              "alt": "VYRE presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-16.png",
+              "alt": "VYRE presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-17.png",
+              "alt": "VYRE presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-18.png",
+              "alt": "VYRE presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-19.png",
+              "alt": "VYRE presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-20.png",
+              "alt": "VYRE presentation slide 20"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-21.png",
+              "alt": "VYRE presentation slide 21"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-22.png",
+              "alt": "VYRE presentation slide 22"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t4/slide-23.png",
+              "alt": "VYRE presentation slide 23"
+            }
           ]
         },
         {
-          "slug": "dockside-digital",
-          "name": "Dockside Digital",
-          "description": "Dockside Digital built a walking-story concept that reveals overlooked local histories through audio and augmented content.",
-          "callout": "Place becomes memorable when its stories are heard.",
+          "slug": "fusion",
+          "name": "Fusion",
+          "description": "Fusion presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Dockside Digital planning story routes" },
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Dockside Digital presenting its prototype" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Dockside Digital showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-01.png",
+              "alt": "Fusion presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-02.png",
+              "alt": "Fusion presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-03.png",
+              "alt": "Fusion presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-04.png",
+              "alt": "Fusion presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-05.png",
+              "alt": "Fusion presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-06.png",
+              "alt": "Fusion presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-07.png",
+              "alt": "Fusion presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-08.png",
+              "alt": "Fusion presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-09.png",
+              "alt": "Fusion presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-10.png",
+              "alt": "Fusion presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-11.png",
+              "alt": "Fusion presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-12.png",
+              "alt": "Fusion presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-13.png",
+              "alt": "Fusion presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-14.png",
+              "alt": "Fusion presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-15.png",
+              "alt": "Fusion presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-16.png",
+              "alt": "Fusion presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-17.png",
+              "alt": "Fusion presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t5/slide-18.png",
+              "alt": "Fusion presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "current-crew",
-          "name": "Current Crew",
-          "description": "Current Crew imagined a peer network that connects teenagers with local volunteering and community projects.",
-          "callout": "Momentum starts when people move together.",
+          "slug": "veloce",
+          "name": "Veloce",
+          "description": "Veloce presented its response to the live brief during Westfield's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Current Crew mapping community needs" },
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Current Crew refining its network" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Current Crew showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-01.png",
+              "alt": "Veloce presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-02.png",
+              "alt": "Veloce presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-03.png",
+              "alt": "Veloce presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-04.png",
+              "alt": "Veloce presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-05.png",
+              "alt": "Veloce presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-06.png",
+              "alt": "Veloce presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-07.png",
+              "alt": "Veloce presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-08.png",
+              "alt": "Veloce presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-09.png",
+              "alt": "Veloce presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-10.png",
+              "alt": "Veloce presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-11.png",
+              "alt": "Veloce presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-12.png",
+              "alt": "Veloce presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-13.png",
+              "alt": "Veloce presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-14.png",
+              "alt": "Veloce presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-15.png",
+              "alt": "Veloce presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-16.png",
+              "alt": "Veloce presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-17.png",
+              "alt": "Veloce presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-18.png",
+              "alt": "Veloce presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w3t6/slide-19.png",
+              "alt": "Veloce presentation slide 19"
+            }
           ]
         }
       ]
     },
     {
-      "slug": "redwood-technical-school",
-      "name": "Redwood Technical School",
-      "shortName": "RTS",
+      "slug": "castle-school",
+      "name": "Castle School",
+      "shortName": "CST",
       "week": 4,
       "location": "Bath",
       "studentCount": 30,
-      "summary": "Redwood Technical School explored how design can make public services, local opportunities and shared spaces easier for young people to use.",
+      "summary": "Castle School joined Evo Academy for week 4, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-16.jpeg",
       "teams": [
         {
-          "slug": "future-form",
-          "name": "Future Form",
-          "description": "Future Form created a modular study space that adapts to focused work, collaboration and creative making.",
-          "callout": "The room should change with the work.",
+          "slug": "aries",
+          "name": "Aries",
+          "description": "Aries presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Future Form modelling its study space" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Future Form sketching spatial ideas" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Future Form showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-01.png",
+              "alt": "Aries presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-02.png",
+              "alt": "Aries presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-03.png",
+              "alt": "Aries presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-04.png",
+              "alt": "Aries presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-05.png",
+              "alt": "Aries presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-06.png",
+              "alt": "Aries presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-07.png",
+              "alt": "Aries presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-08.png",
+              "alt": "Aries presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-09.png",
+              "alt": "Aries presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-10.png",
+              "alt": "Aries presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-11.png",
+              "alt": "Aries presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-12.png",
+              "alt": "Aries presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-13.png",
+              "alt": "Aries presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-14.png",
+              "alt": "Aries presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-15.png",
+              "alt": "Aries presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-16.png",
+              "alt": "Aries presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t1/slide-17.png",
+              "alt": "Aries presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "kindred",
-          "name": "Kindred",
-          "description": "Kindred developed an intergenerational skills exchange pairing young people with residents who have knowledge to share.",
-          "callout": "Useful knowledge should travel in both directions.",
+          "slug": "slate-future",
+          "name": "Slate Future",
+          "description": "Slate Future presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Kindred listening during research" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Kindred reviewing the exchange model" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Kindred showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-01.png",
+              "alt": "Slate Future presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-02.png",
+              "alt": "Slate Future presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-03.png",
+              "alt": "Slate Future presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-04.png",
+              "alt": "Slate Future presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-05.png",
+              "alt": "Slate Future presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-06.png",
+              "alt": "Slate Future presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-07.png",
+              "alt": "Slate Future presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-08.png",
+              "alt": "Slate Future presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-09.png",
+              "alt": "Slate Future presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-10.png",
+              "alt": "Slate Future presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-11.png",
+              "alt": "Slate Future presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-12.png",
+              "alt": "Slate Future presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-13.png",
+              "alt": "Slate Future presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-14.png",
+              "alt": "Slate Future presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-15.png",
+              "alt": "Slate Future presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t2/slide-16.png",
+              "alt": "Slate Future presentation slide 16"
+            }
           ]
         },
         {
-          "slug": "made-local",
-          "name": "Made Local",
-          "description": "Made Local designed a discovery brand for independent businesses, workshops and creative experiences across the city.",
-          "callout": "Local becomes exciting when discovery feels effortless.",
+          "slug": "stryde",
+          "name": "Stryde",
+          "description": "Stryde presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Made Local presenting its discovery brand" },
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Made Local working on the campaign" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Made Local showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-01.png",
+              "alt": "Stryde presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-02.png",
+              "alt": "Stryde presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-03.png",
+              "alt": "Stryde presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-04.png",
+              "alt": "Stryde presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-05.png",
+              "alt": "Stryde presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-06.png",
+              "alt": "Stryde presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-07.png",
+              "alt": "Stryde presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-08.png",
+              "alt": "Stryde presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-09.png",
+              "alt": "Stryde presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-10.png",
+              "alt": "Stryde presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-11.png",
+              "alt": "Stryde presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-12.png",
+              "alt": "Stryde presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-13.png",
+              "alt": "Stryde presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-14.png",
+              "alt": "Stryde presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-15.png",
+              "alt": "Stryde presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-16.png",
+              "alt": "Stryde presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t3/slide-17.png",
+              "alt": "Stryde presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "reset-studio",
-          "name": "Reset Studio",
-          "description": "Reset Studio proposed calm, bookable reset spaces for students who need a short break from busy school environments.",
-          "callout": "A pause can be part of making progress.",
+          "slug": "trail-forge",
+          "name": "Trail Forge",
+          "description": "Trail Forge presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Reset Studio discussing student needs" },
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Reset Studio researching restorative spaces" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Reset Studio showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-01.png",
+              "alt": "Trail Forge presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-02.png",
+              "alt": "Trail Forge presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-03.png",
+              "alt": "Trail Forge presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-04.png",
+              "alt": "Trail Forge presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-05.png",
+              "alt": "Trail Forge presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-06.png",
+              "alt": "Trail Forge presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-07.png",
+              "alt": "Trail Forge presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-08.png",
+              "alt": "Trail Forge presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-09.png",
+              "alt": "Trail Forge presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-10.png",
+              "alt": "Trail Forge presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-11.png",
+              "alt": "Trail Forge presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-12.png",
+              "alt": "Trail Forge presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-13.png",
+              "alt": "Trail Forge presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-14.png",
+              "alt": "Trail Forge presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-15.png",
+              "alt": "Trail Forge presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-16.png",
+              "alt": "Trail Forge presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-17.png",
+              "alt": "Trail Forge presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t4/slide-18.png",
+              "alt": "Trail Forge presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "north-star",
-          "name": "North Star",
-          "description": "North Star created a simple goal-setting tool that translates big ambitions into visible weekly actions.",
-          "callout": "Direction matters more than having every answer.",
+          "slug": "animal-kingdom",
+          "name": "Animal Kingdom",
+          "description": "Animal Kingdom presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "North Star sketching its planning tool" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "North Star building its prototype" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "North Star showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-01.png",
+              "alt": "Animal Kingdom presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-02.png",
+              "alt": "Animal Kingdom presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-03.png",
+              "alt": "Animal Kingdom presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-04.png",
+              "alt": "Animal Kingdom presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-05.png",
+              "alt": "Animal Kingdom presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-06.png",
+              "alt": "Animal Kingdom presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-07.png",
+              "alt": "Animal Kingdom presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-08.png",
+              "alt": "Animal Kingdom presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-09.png",
+              "alt": "Animal Kingdom presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-10.png",
+              "alt": "Animal Kingdom presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-11.png",
+              "alt": "Animal Kingdom presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-12.png",
+              "alt": "Animal Kingdom presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-13.png",
+              "alt": "Animal Kingdom presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-14.png",
+              "alt": "Animal Kingdom presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-15.png",
+              "alt": "Animal Kingdom presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-16.png",
+              "alt": "Animal Kingdom presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-17.png",
+              "alt": "Animal Kingdom presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t5/slide-18.png",
+              "alt": "Animal Kingdom presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "civic-spark",
-          "name": "Civic Spark",
-          "description": "Civic Spark designed a youth-friendly way to propose, debate and vote on improvements to shared neighbourhood spaces.",
-          "callout": "Participation works when the process feels made for you.",
+          "slug": "vibora",
+          "name": "Vibora",
+          "description": "Vibora presented its response to the live brief during Castle School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Civic Spark debating local priorities" },
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Civic Spark presenting its voting concept" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Civic Spark showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-01.png",
+              "alt": "Vibora presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-02.png",
+              "alt": "Vibora presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-03.png",
+              "alt": "Vibora presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-04.png",
+              "alt": "Vibora presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-05.png",
+              "alt": "Vibora presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-06.png",
+              "alt": "Vibora presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-07.png",
+              "alt": "Vibora presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-08.png",
+              "alt": "Vibora presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-09.png",
+              "alt": "Vibora presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-10.png",
+              "alt": "Vibora presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-11.png",
+              "alt": "Vibora presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-12.png",
+              "alt": "Vibora presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-13.png",
+              "alt": "Vibora presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-14.png",
+              "alt": "Vibora presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-15.png",
+              "alt": "Vibora presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w4t6/slide-16.png",
+              "alt": "Vibora presentation slide 16"
+            }
           ]
         }
       ]
     },
     {
-      "slug": "meadow-park-academy",
-      "name": "Meadow Park Academy",
-      "shortName": "MPA",
+      "slug": "bishop-foxs",
+      "name": "Bishop Fox's",
+      "shortName": "BFX",
       "week": 5,
       "location": "Frome",
       "studentCount": 29,
-      "summary": "Meadow Park Academy centred nature, food and wellbeing, turning local observations into practical services and expressive campaigns.",
+      "summary": "Bishop Fox's joined Evo Academy for week 5, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-15.jpeg",
       "teams": [
         {
-          "slug": "field-notes",
-          "name": "Field Notes",
-          "description": "Field Notes designed an outdoor learning journal that rewards curiosity, observation and repeat visits to local green spaces.",
-          "callout": "Looking closely is the first creative skill.",
+          "slug": "lost-elements",
+          "name": "Lost Elements",
+          "description": "Lost Elements presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Field Notes developing its journal" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Field Notes sketching observation prompts" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Field Notes showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-01.png",
+              "alt": "Lost Elements presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-02.png",
+              "alt": "Lost Elements presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-03.png",
+              "alt": "Lost Elements presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-04.png",
+              "alt": "Lost Elements presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-05.png",
+              "alt": "Lost Elements presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-06.png",
+              "alt": "Lost Elements presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-07.png",
+              "alt": "Lost Elements presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-08.png",
+              "alt": "Lost Elements presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-09.png",
+              "alt": "Lost Elements presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-10.png",
+              "alt": "Lost Elements presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-11.png",
+              "alt": "Lost Elements presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-12.png",
+              "alt": "Lost Elements presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-13.png",
+              "alt": "Lost Elements presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-14.png",
+              "alt": "Lost Elements presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-15.png",
+              "alt": "Lost Elements presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-16.png",
+              "alt": "Lost Elements presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-17.png",
+              "alt": "Lost Elements presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-18.png",
+              "alt": "Lost Elements presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-19.png",
+              "alt": "Lost Elements presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t1/slide-20.png",
+              "alt": "Lost Elements presentation slide 20"
+            }
           ]
         },
         {
-          "slug": "seed-and-sole",
-          "name": "Seed & Sole",
-          "description": "Seed & Sole imagined a shoe-care kit whose packaging can be planted to grow pollinator-friendly flowers.",
-          "callout": "A product can leave something better behind.",
+          "slug": "chamele-on",
+          "name": "Chamele-on",
+          "description": "Chamele-on presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Seed and Sole sketching its product" },
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Seed and Sole collaborating on packaging" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Seed and Sole showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-01.png",
+              "alt": "Chamele-on presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-02.png",
+              "alt": "Chamele-on presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-03.png",
+              "alt": "Chamele-on presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-04.png",
+              "alt": "Chamele-on presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-05.png",
+              "alt": "Chamele-on presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-06.png",
+              "alt": "Chamele-on presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-07.png",
+              "alt": "Chamele-on presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-08.png",
+              "alt": "Chamele-on presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-09.png",
+              "alt": "Chamele-on presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-10.png",
+              "alt": "Chamele-on presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-11.png",
+              "alt": "Chamele-on presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-12.png",
+              "alt": "Chamele-on presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-13.png",
+              "alt": "Chamele-on presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-14.png",
+              "alt": "Chamele-on presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-15.png",
+              "alt": "Chamele-on presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-16.png",
+              "alt": "Chamele-on presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-17.png",
+              "alt": "Chamele-on presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-18.png",
+              "alt": "Chamele-on presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t2/slide-19.png",
+              "alt": "Chamele-on presentation slide 19"
+            }
           ]
         },
         {
-          "slug": "good-growth",
-          "name": "Good Growth",
-          "description": "Good Growth created a student-run micro-grant for small ideas that improve the school environment.",
-          "callout": "Give young ideas a little room and they grow quickly.",
+          "slug": "lusso",
+          "name": "Lusso",
+          "description": "Lusso presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Good Growth pitching the micro-grant" },
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Good Growth receiving feedback" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Good Growth showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-01.png",
+              "alt": "Lusso presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-02.png",
+              "alt": "Lusso presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-03.png",
+              "alt": "Lusso presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-04.png",
+              "alt": "Lusso presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-05.png",
+              "alt": "Lusso presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-06.png",
+              "alt": "Lusso presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-07.png",
+              "alt": "Lusso presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-08.png",
+              "alt": "Lusso presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-09.png",
+              "alt": "Lusso presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-10.png",
+              "alt": "Lusso presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-11.png",
+              "alt": "Lusso presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-12.png",
+              "alt": "Lusso presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-13.png",
+              "alt": "Lusso presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-14.png",
+              "alt": "Lusso presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-15.png",
+              "alt": "Lusso presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t3/slide-16.png",
+              "alt": "Lusso presentation slide 16"
+            }
           ]
         },
         {
-          "slug": "common-ground",
-          "name": "Common Ground",
-          "description": "Common Ground developed a shared garden programme designed around food, conversation and practical wellbeing skills.",
-          "callout": "Shared work makes shared ground.",
+          "slug": "clf-and-gem",
+          "name": "CLF & GEM",
+          "description": "CLF & GEM presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Common Ground researching wellbeing" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Common Ground mapping its garden programme" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Common Ground showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-01.png",
+              "alt": "CLF & GEM presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-02.png",
+              "alt": "CLF & GEM presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-03.png",
+              "alt": "CLF & GEM presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-04.png",
+              "alt": "CLF & GEM presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-05.png",
+              "alt": "CLF & GEM presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-06.png",
+              "alt": "CLF & GEM presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-07.png",
+              "alt": "CLF & GEM presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-08.png",
+              "alt": "CLF & GEM presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-09.png",
+              "alt": "CLF & GEM presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-10.png",
+              "alt": "CLF & GEM presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-11.png",
+              "alt": "CLF & GEM presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-12.png",
+              "alt": "CLF & GEM presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-13.png",
+              "alt": "CLF & GEM presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-14.png",
+              "alt": "CLF & GEM presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-15.png",
+              "alt": "CLF & GEM presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-16.png",
+              "alt": "CLF & GEM presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-17.png",
+              "alt": "CLF & GEM presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-18.png",
+              "alt": "CLF & GEM presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-19.png",
+              "alt": "CLF & GEM presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-20.png",
+              "alt": "CLF & GEM presentation slide 20"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t4/slide-21.png",
+              "alt": "CLF & GEM presentation slide 21"
+            }
           ]
         },
         {
-          "slug": "wild-type",
-          "name": "Wild Type",
-          "description": "Wild Type built a bold identity for youth-led nature events that feel energetic, social and culturally relevant.",
-          "callout": "Nature does not need to look quiet to matter.",
+          "slug": "c-kers",
+          "name": "C.Kers",
+          "description": "C.Kers presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Wild Type creating its identity system" },
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Wild Type presenting the campaign" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Wild Type showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-01.png",
+              "alt": "C.Kers presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-02.png",
+              "alt": "C.Kers presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-03.png",
+              "alt": "C.Kers presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-04.png",
+              "alt": "C.Kers presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-05.png",
+              "alt": "C.Kers presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-06.png",
+              "alt": "C.Kers presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-07.png",
+              "alt": "C.Kers presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-08.png",
+              "alt": "C.Kers presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-09.png",
+              "alt": "C.Kers presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-10.png",
+              "alt": "C.Kers presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-11.png",
+              "alt": "C.Kers presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-12.png",
+              "alt": "C.Kers presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-13.png",
+              "alt": "C.Kers presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-14.png",
+              "alt": "C.Kers presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-15.png",
+              "alt": "C.Kers presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-16.png",
+              "alt": "C.Kers presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-17.png",
+              "alt": "C.Kers presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t5/slide-18.png",
+              "alt": "C.Kers presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "rooted",
-          "name": "Rooted",
-          "description": "Rooted designed a local food map connecting affordable produce, community kitchens and beginner-friendly cooking sessions.",
-          "callout": "Healthy choices need useful routes, not lectures.",
+          "slug": "verocious",
+          "name": "Verocious",
+          "description": "Verocious presented its response to the live brief during Bishop Fox's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Rooted mapping the food journey" },
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Rooted discussing its service idea" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Rooted showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-01.png",
+              "alt": "Verocious presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-02.png",
+              "alt": "Verocious presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-03.png",
+              "alt": "Verocious presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-04.png",
+              "alt": "Verocious presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-05.png",
+              "alt": "Verocious presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-06.png",
+              "alt": "Verocious presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-07.png",
+              "alt": "Verocious presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-08.png",
+              "alt": "Verocious presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-09.png",
+              "alt": "Verocious presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-10.png",
+              "alt": "Verocious presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-11.png",
+              "alt": "Verocious presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-12.png",
+              "alt": "Verocious presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-13.png",
+              "alt": "Verocious presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-14.png",
+              "alt": "Verocious presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-15.png",
+              "alt": "Verocious presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-16.png",
+              "alt": "Verocious presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-17.png",
+              "alt": "Verocious presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-18.png",
+              "alt": "Verocious presentation slide 18"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-19.png",
+              "alt": "Verocious presentation slide 19"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w5t6/slide-20.png",
+              "alt": "Verocious presentation slide 20"
+            }
           ]
         }
       ]
     },
     {
-      "slug": "riverside-sixth-form",
-      "name": "Riverside Sixth Form",
-      "shortName": "RSF",
+      "slug": "preston-school",
+      "name": "Preston School",
+      "shortName": "PRS",
       "week": 6,
       "location": "Yeovil",
       "studentCount": 33,
-      "summary": "Riverside Sixth Form closed the six-week programme by looking ahead: new routes into work, stronger peer networks and confident public storytelling.",
+      "summary": "Preston School joined Evo Academy for week 6, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-17.jpeg",
       "teams": [
         {
-          "slug": "next-move",
-          "name": "Next Move",
-          "description": "Next Move created a decision tool that helps students compare pathways through the things they value, not just job titles.",
-          "callout": "A useful choice begins with better questions.",
+          "slug": "runova",
+          "name": "Runova",
+          "description": "Runova presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Next Move gathering pathway feedback" },
-            { "type": "image", "src": "/figma-assets/raw-16.jpeg", "alt": "Next Move prototyping its decision tool" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Next Move showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-01.png",
+              "alt": "Runova presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-02.png",
+              "alt": "Runova presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-03.png",
+              "alt": "Runova presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-04.png",
+              "alt": "Runova presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-05.png",
+              "alt": "Runova presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-06.png",
+              "alt": "Runova presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-07.png",
+              "alt": "Runova presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-08.png",
+              "alt": "Runova presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-09.png",
+              "alt": "Runova presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-10.png",
+              "alt": "Runova presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-11.png",
+              "alt": "Runova presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-12.png",
+              "alt": "Runova presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-13.png",
+              "alt": "Runova presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-14.png",
+              "alt": "Runova presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-15.png",
+              "alt": "Runova presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-16.png",
+              "alt": "Runova presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t1/slide-17.png",
+              "alt": "Runova presentation slide 17"
+            }
+          ],
+          "presentationUrl": "https://docs.google.com/presentation/d/1tC-ndGQz3R7l8sQQM2EdS8hUwb_2Fs60fkxuQJJl0So/edit?usp=drivesdk"
+        },
+        {
+          "slug": "abyss",
+          "name": "Abyss",
+          "description": "Abyss presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
+          "slides": [
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-01.png",
+              "alt": "Abyss presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-02.png",
+              "alt": "Abyss presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-03.png",
+              "alt": "Abyss presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-04.png",
+              "alt": "Abyss presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-05.png",
+              "alt": "Abyss presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-06.png",
+              "alt": "Abyss presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-07.png",
+              "alt": "Abyss presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-08.png",
+              "alt": "Abyss presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-09.png",
+              "alt": "Abyss presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-10.png",
+              "alt": "Abyss presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-11.png",
+              "alt": "Abyss presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-12.png",
+              "alt": "Abyss presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-13.png",
+              "alt": "Abyss presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-14.png",
+              "alt": "Abyss presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-15.png",
+              "alt": "Abyss presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t2/slide-16.png",
+              "alt": "Abyss presentation slide 16"
+            }
           ]
         },
         {
-          "slug": "launch-pad",
-          "name": "Launch Pad",
-          "description": "Launch Pad designed a short accelerator that helps students test a side project with mentors, users and a tiny budget.",
-          "callout": "Start small enough to start now.",
+          "slug": "clarks-countries",
+          "name": "Clarks Countries",
+          "description": "Clarks Countries presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Launch Pad testing an early concept" },
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Launch Pad presenting its accelerator" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Launch Pad showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-01.png",
+              "alt": "Clarks Countries presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-02.png",
+              "alt": "Clarks Countries presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-03.png",
+              "alt": "Clarks Countries presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-04.png",
+              "alt": "Clarks Countries presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-05.png",
+              "alt": "Clarks Countries presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-06.png",
+              "alt": "Clarks Countries presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-07.png",
+              "alt": "Clarks Countries presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-08.png",
+              "alt": "Clarks Countries presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-09.png",
+              "alt": "Clarks Countries presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-10.png",
+              "alt": "Clarks Countries presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-12.png",
+              "alt": "Clarks Countries presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-13.png",
+              "alt": "Clarks Countries presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-14.png",
+              "alt": "Clarks Countries presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-15.png",
+              "alt": "Clarks Countries presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-16.png",
+              "alt": "Clarks Countries presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-17.png",
+              "alt": "Clarks Countries presentation slide 17"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t3/slide-18.png",
+              "alt": "Clarks Countries presentation slide 18"
+            }
           ]
         },
         {
-          "slug": "young-futures",
-          "name": "Young Futures",
-          "description": "Young Futures created a content series showing honest, varied routes from education into meaningful work.",
-          "callout": "There is more than one good route forward.",
+          "slug": "x-stretch",
+          "name": "X-Stretch",
+          "description": "X-Stretch presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-11.jpeg", "alt": "Young Futures interviewing a mentor" },
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Young Futures planning its content series" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Young Futures showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-01.png",
+              "alt": "X-Stretch presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-02.png",
+              "alt": "X-Stretch presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-03.png",
+              "alt": "X-Stretch presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-04.png",
+              "alt": "X-Stretch presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-05.png",
+              "alt": "X-Stretch presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-06.png",
+              "alt": "X-Stretch presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-07.png",
+              "alt": "X-Stretch presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-08.png",
+              "alt": "X-Stretch presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-09.png",
+              "alt": "X-Stretch presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-10.png",
+              "alt": "X-Stretch presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-11.png",
+              "alt": "X-Stretch presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-12.png",
+              "alt": "X-Stretch presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-13.png",
+              "alt": "X-Stretch presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-14.png",
+              "alt": "X-Stretch presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-15.png",
+              "alt": "X-Stretch presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-16.png",
+              "alt": "X-Stretch presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t4/slide-17.png",
+              "alt": "X-Stretch presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "studio-six",
-          "name": "Studio Six",
-          "description": "Studio Six proposed a roaming creative studio that brings equipment, briefs and industry support directly into schools.",
-          "callout": "Opportunity travels further when the studio can move.",
+          "slug": "trainee",
+          "name": "Trainee",
+          "description": "Trainee presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-06.jpeg", "alt": "Studio Six researching mobile learning" },
-            { "type": "image", "src": "/figma-assets/raw-20.jpeg", "alt": "Studio Six sketching the mobile studio" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Studio Six showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-01.png",
+              "alt": "Trainee presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-02.png",
+              "alt": "Trainee presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-03.png",
+              "alt": "Trainee presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-04.png",
+              "alt": "Trainee presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-05.png",
+              "alt": "Trainee presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-06.png",
+              "alt": "Trainee presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-07.png",
+              "alt": "Trainee presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-08.png",
+              "alt": "Trainee presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-09.png",
+              "alt": "Trainee presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-10.png",
+              "alt": "Trainee presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-11.png",
+              "alt": "Trainee presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-12.png",
+              "alt": "Trainee presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-13.png",
+              "alt": "Trainee presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-14.png",
+              "alt": "Trainee presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-15.png",
+              "alt": "Trainee presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-16.png",
+              "alt": "Trainee presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t5/slide-17.png",
+              "alt": "Trainee presentation slide 17"
+            }
           ]
         },
         {
-          "slug": "momentum",
-          "name": "Momentum",
-          "description": "Momentum developed a peer accountability format that turns personal goals into weekly group progress.",
-          "callout": "Progress is easier to see when someone sees it with you.",
+          "slug": "fieldies",
+          "name": "Fieldies",
+          "description": "Fieldies presented its response to the live brief during Preston School's week at Evo Academy.",
+          "callout": "An original idea, developed together and shared with confidence.",
           "slides": [
-            { "type": "image", "src": "/figma-assets/raw-15.jpeg", "alt": "Momentum setting shared goals" },
-            { "type": "image", "src": "/figma-assets/raw-17.jpeg", "alt": "Momentum reflecting on feedback" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Momentum showcase film" }
-          ]
-        },
-        {
-          "slug": "upstream",
-          "name": "Upstream",
-          "description": "Upstream imagined a network of alumni micro-mentors who can answer one practical career question at a time.",
-          "callout": "One useful answer can unlock the next move.",
-          "slides": [
-            { "type": "image", "src": "/figma-assets/raw-14.jpeg", "alt": "Upstream presenting its mentor network" },
-            { "type": "image", "src": "/figma-assets/raw-07.jpeg", "alt": "Upstream building the service flow" },
-            { "type": "video", "src": "https://player.vimeo.com/video/1163213040?title=0&byline=0&portrait=0", "title": "Upstream showcase film" }
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-01.png",
+              "alt": "Fieldies presentation slide 1"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-02.png",
+              "alt": "Fieldies presentation slide 2"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-03.png",
+              "alt": "Fieldies presentation slide 3"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-04.png",
+              "alt": "Fieldies presentation slide 4"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-05.png",
+              "alt": "Fieldies presentation slide 5"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-06.png",
+              "alt": "Fieldies presentation slide 6"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-07.png",
+              "alt": "Fieldies presentation slide 7"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-08.png",
+              "alt": "Fieldies presentation slide 8"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-09.png",
+              "alt": "Fieldies presentation slide 9"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-10.png",
+              "alt": "Fieldies presentation slide 10"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-11.png",
+              "alt": "Fieldies presentation slide 11"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-12.png",
+              "alt": "Fieldies presentation slide 12"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-13.png",
+              "alt": "Fieldies presentation slide 13"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-14.png",
+              "alt": "Fieldies presentation slide 14"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-15.png",
+              "alt": "Fieldies presentation slide 15"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-16.png",
+              "alt": "Fieldies presentation slide 16"
+            },
+            {
+              "type": "image",
+              "src": "/presentations/w6t6/slide-17.png",
+              "alt": "Fieldies presentation slide 17"
+            }
           ]
         }
       ]

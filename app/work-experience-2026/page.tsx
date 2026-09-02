@@ -6,7 +6,7 @@ import styles from "./work-experience.module.css";
 
 export const metadata: Metadata = {
   title: "Work Experience 2026 | Evo Academy",
-  description: "Explore six weeks, six schools and 36 teams from the Evo Academy 2026 work experience programme.",
+  description: "Explore six weeks, six schools and 35 teams from the Evo Academy 2026 work experience programme.",
 };
 
 const stages = [
@@ -50,9 +50,20 @@ export default function WorkExperience2026Page() {
                 <span>Schools</span>
               </div>
               <div className={styles.programmeStat}>
-                <strong>{programme.teamCount}</strong>
-                <span>Teams</span>
+                <strong>{programme.studentCount}</strong>
+                <span>Students</span>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.schoolsSection} id="schools">
+          <div className={styles.sectionInner}>
+            <SectionHeading>Six schools</SectionHeading>
+            <div className={styles.schoolGrid}>
+              {programme.schools.map((school) => (
+                <SchoolCard key={school.slug} school={school} />
+              ))}
             </div>
           </div>
         </section>
@@ -60,7 +71,7 @@ export default function WorkExperience2026Page() {
         <section className={styles.programmeOverview}>
           <div className={styles.sectionInner}>
             <div className={styles.programmeOverviewCopy}>
-              <h2>One school. One week. Six teams.</h2>
+              <h2>One school. One week. Five or six teams.</h2>
               <p>
                 Each week follows the same creative rhythm: understand a live brief, develop an original response,
                 make the idea tangible and share it with an audience. The result is a portfolio of work that belongs
@@ -73,17 +84,6 @@ export default function WorkExperience2026Page() {
                   <span>{number}</span>
                   <h3>{label}</h3>
                 </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.schoolsSection} id="schools">
-          <div className={styles.sectionInner}>
-            <SectionHeading>Six schools</SectionHeading>
-            <div className={styles.schoolGrid}>
-              {programme.schools.map((school) => (
-                <SchoolCard key={school.slug} school={school} />
               ))}
             </div>
           </div>

@@ -187,7 +187,6 @@ export default function Home() {
             width={369}
           />
 
-          <SectionTitle className={styles.whyTitle}>Why?</SectionTitle>
           </div>
         </section>
 
@@ -212,15 +211,13 @@ export default function Home() {
                 Five hands-on days for young people to work with industry mentors, shape an idea and turn it into
                 something they can present, share and be proud of.
               </p>
-              <Link className={styles.showcaseCta} href="/work-experience-2026">
+              <Link className={styles.showcaseCta} href="/work-experience-2026" >
                 2026 Showcase
                 <span aria-hidden="true">↗</span>
               </Link>
             </div>
           </div>
         </section>
-
-        <VideoShowcase />
 
         <section aria-labelledby="programme-heading" className={styles.programme} id="programme">
           <Image
@@ -252,7 +249,7 @@ export default function Home() {
           />
 
           <SectionTitle className={styles.programmeTitle}>
-            <span id="programme-heading">Title</span>
+            <span id="programme-heading">Test</span>
           </SectionTitle>
 
           <p className={styles.galleryHint}>Swipe to explore</p>

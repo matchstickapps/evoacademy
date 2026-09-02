@@ -59,18 +59,11 @@ export default async function TeamPage({ params }: TeamPageProps) {
                 width={620}
               />
             </div>
-            <MediaSlider slides={team.slides} teamName={team.name} />
-          </div>
-        </section>
-
-        <section className={styles.storySection}>
-          <div className={styles.sectionInner}>
-            <div>
-              <p className={styles.storyEyebrow}>The idea</p>
-              <h2>{team.name}</h2>
-              <p className={styles.storyDescription}>{team.description}</p>
-            </div>
-            <blockquote className={styles.teamCallout}>“{team.callout}”</blockquote>
+            <MediaSlider
+              presentationUrl={team.presentationUrl}
+              slides={team.slides}
+              teamName={team.name}
+            />
           </div>
         </section>
 
