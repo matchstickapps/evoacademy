@@ -42,12 +42,13 @@ export default function MediaSlider({ presentationUrl, slides, teamName }: Media
           />
         ) : (
           <iframe
-            allow="autoplay; fullscreen; picture-in-picture"
+            allow="fullscreen; picture-in-picture; autoplay"
             allowFullScreen
             loading="lazy"
-            src={activeSlide.src}
+            src={activeSlide.src + (activeSlide.src.includes("?") ? "&" : "?") + "muted=1"}
             title={activeSlide.title}
           />
+    
         )}
 
         <button
