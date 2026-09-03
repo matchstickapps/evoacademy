@@ -249,7 +249,7 @@ export default function Home() {
           />
 
           <SectionTitle className={styles.programmeTitle}>
-            <span id="programme-heading">Test</span>
+            <span id="programme-heading">In Action</span>
           </SectionTitle>
 
           <p className={styles.galleryHint}>Swipe to explore</p>

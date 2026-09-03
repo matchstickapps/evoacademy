@@ -14,7 +14,13 @@
       "location": "Taunton",
       "studentCount": 26,
       "summary": "Whitestone School joined Evo Academy for week 1, working in 5 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-07.jpeg",
+      "heroImage": "/shoe_whitestone.png",
+      "socialImages": [
+        "/figma-assets/raw-07.jpeg",
+        "/figma-assets/raw-07.jpeg",
+        "/figma-assets/raw-07.jpeg",
+        "/figma-assets/raw-06.jpeg"
+      ],
       "teams": [
         {
           "slug": "rewind",
@@ -492,6 +498,9 @@
       "studentCount": 31,
       "summary": "Crispin joined Evo Academy for week 2, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-11.jpeg",
+      "socialImages": [
+        "/figma-assets/raw-11.jpeg"
+      ],
       "teams": [
         {
           "slug": "super-step",
@@ -1172,6 +1181,10 @@
       "studentCount": 28,
       "summary": "Westfield joined Evo Academy for week 3, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-14.jpeg",
+      "socialImages": [
+        "/figma-assets/raw-14.jpeg",
+        "/figma-assets/raw-20.jpeg"
+      ],
       "teams": [
         {
           "slug": "slip-clip",
@@ -1826,7 +1839,10 @@
       "location": "Bath",
       "studentCount": 30,
       "summary": "Castle School joined Evo Academy for week 4, working in 6 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-16.jpeg",
+      "heroImage": "/shoe_castle.png",
+      "socialImages": [
+        "/figma-assets/raw-16.jpeg"
+      ],
       "teams": [
         {
           "slug": "aries",
@@ -2396,7 +2412,10 @@
       "location": "Frome",
       "studentCount": 29,
       "summary": "Bishop Fox's joined Evo Academy for week 5, working in 6 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-15.jpeg",
+      "heroImage": "/shoe_bishop.png",
+      "socialImages": [
+        "/figma-assets/raw-15.jpeg"
+      ],
       "teams": [
         {
           "slug": "lost-elements",
@@ -3027,6 +3046,9 @@
       "studentCount": 33,
       "summary": "Preston School joined Evo Academy for week 6, working in 6 teams to develop and present original responses to the live brief.",
       "heroImage": "/figma-assets/raw-17.jpeg",
+      "socialImages": [
+        "/figma-assets/raw-17.jpeg"
+      ],
       "teams": [
         {
           "slug": "runova",

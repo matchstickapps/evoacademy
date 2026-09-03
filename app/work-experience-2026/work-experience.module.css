@@ -633,7 +633,8 @@
 .socialGallery {
   display: grid;
   gap: clamp(10px, 1.04vw, 20px);
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 340px));
+  justify-content: center;
   margin: 0 auto;
   max-width: 1920px;
   padding: 0 clamp(20px, 2.5vw, 48px);

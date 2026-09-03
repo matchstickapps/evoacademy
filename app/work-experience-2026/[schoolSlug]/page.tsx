@@ -9,8 +9,6 @@ type SchoolPageProps = {
   params: Promise<{ schoolSlug: string }>;
 };
 
-const socialImages = ["raw-14.jpeg", "raw-06.jpeg", "raw-07.jpeg", "raw-17.jpeg", "raw-20.jpeg"];
-
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -121,21 +119,23 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
           </div>
         </section>
 
-        <section className={styles.socialSection}>
-          <SectionHeading>Social content</SectionHeading>
-          <div className={styles.socialGallery}>
-            {socialImages.map((image, index) => (
-              <div className={styles.socialImage} key={image}>
-                <Image
-                  alt={`${school.name} social content ${index + 1}`}
-                  fill
-                  sizes="(max-width: 767px) 74vw, 20vw"
-                  src={`/figma-assets/${image}`}
-                />
-              </div>
-            ))}
-          </div>
-        </section>
+        {school.socialImages.length > 0 && (
+          <section className={styles.socialSection}>
+            <SectionHeading>Social content</SectionHeading>
+            <div className={styles.socialGallery}>
+              {school.socialImages.map((image, index) => (
+                <div className={styles.socialImage} key={image}>
+                  <Image
+                    alt={`${school.name} social content ${index + 1}`}
+                    fill
+                    sizes="(max-width: 767px) 74vw, 340px"
+                    src={image}
+                  />
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <ProgrammeFooter />
       </div>

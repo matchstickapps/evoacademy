@@ -32,6 +32,7 @@ export type School = {
   studentCount: number;
   summary: string;
   heroImage: string;
+  socialImages: string[];
   teams: Team[];
 };
 
