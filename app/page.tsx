@@ -1,7 +1,15 @@
 import Image from "next/image";
+import type { Metadata } from "next";
 import Link from "next/link";
 import styles from "./page.module.css";
-import VideoShowcase from "./video-showcase";
+import SiteHeader from "./site-header";
+import { brandFonts } from "./brand-fonts";
+import topStyles from "./home-top.module.css";
+
+export const metadata: Metadata = {
+  title: "This Is Where Futures Are Made | Evo Academy",
+  description: "Connecting education and industry through creative, hands-on experiences for young people.",
+};
 
 const asset = (name: string) => `/figma-assets/${name}`;
 
@@ -14,12 +22,12 @@ type PolaroidProps = {
 
 function Polaroid({ alt, className, objectPosition, src }: PolaroidProps) {
   return (
-    <figure className={`${styles.polaroid} ${className}`}>
+    <figure className={`${topStyles.polaroid} ${className}`}>
       <Image
         alt={alt}
         fill
         loading="eager"
-        sizes="(max-width: 767px) 52vw, (max-width: 900px) 30vw, 22vw"
+        sizes="(max-width: 767px) 45vw, 20vw"
         src={src}
         style={{ objectPosition }}
       />
@@ -79,129 +87,47 @@ export default function Home() {
   return (
     <main className={styles.page} id="top">
       <div className={styles.canvas}>
-        <section aria-labelledby="hero-heading" className={styles.hero}>
-          <div className={styles.heroInner}>
-          <Image
-            aria-hidden="true"
-            alt=""
-            className={styles.heroRibbon}
-            height={690}
-            loading="eager"
-            src={asset("svg-06.svg")}
-            unoptimized
-            width={838}
-          />
-          <Image
-            aria-hidden="true"
-            alt=""
-            className={styles.heroOrbit}
-            height={1605}
-            loading="eager"
-            src={asset("svg-04.svg")}
-            unoptimized
-            width={725}
-          />
-
-          <header className={styles.header} id="partners">
-            <a aria-label="Evo Academy — home" className={styles.evoLogo} href="#top">
-              <Image alt="Evo Academy" fill loading="eager" sizes="5vw" src={asset("menu-logo-1.png")} />
-            </a>
-            <a
-              aria-label="Futures For All"
-              className={styles.ffaLogo}
-              href="https://www.futuresforall.org/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <Image alt="Futures For All" fill loading="eager" sizes="13vw" src={asset("futures-for-all.svg")} unoptimized />
-            </a>
-            <a
-              aria-label="Clarks"
-              className={styles.clarksLogo}
-              href="https://www.clarks.com/"
-              rel="noreferrer"
-              target="_blank"
-            >
-              <Image alt="Clarks" fill loading="eager" sizes="9vw" src={asset("clarks.svg")} unoptimized />
-            </a>
-          </header>
-
-          <div className={styles.heroCopy}>
-            <h1 id="hero-heading">
-              <span>Create.</span>
-              <span>Build.</span>
-              <span>Launch.</span>
-            </h1>
-            <Image
-              aria-hidden="true"
-              alt=""
-              className={styles.heroUnderline}
-              height={35}
-              src={asset("svg-07.svg")}
-              unoptimized
-              width={757}
-            />
-          </div>
-          <p className={styles.heroSubtitle}>5 day work experience programme</p>
-
-          <div aria-label="Programme highlights" className={styles.heroCollage}>
-            <Polaroid
-              alt="Two students working together on a laptop"
-              className={styles.photoTeam}
-              src={asset("raw-07.jpeg")}
-            />
-            <Polaroid
-              alt="A mentor speaking with students"
-              className={styles.photoSpeaker}
-              objectPosition="center 37%"
-              src={asset("raw-11.jpeg")}
-            />
-            <Polaroid
-              alt="A student building a presentation on a laptop"
-              className={styles.photoLaptop}
-              objectPosition="center"
-              src={asset("raw-16.jpeg")}
-            />
-            <Polaroid
-              alt="A participant sketching a trainer design"
-              className={styles.photoSketch}
-              objectPosition="center 64%"
-              src={asset("raw-20.jpeg")}
-            />
-          </div>
-
-          <Image
-            aria-hidden="true"
-            alt=""
-            className={styles.starsSticker}
-            height={388}
-            src={asset("sticker-stars.png")}
-            width={425}
-          />
-          <Image
-            aria-hidden="true"
-            alt=""
-            className={styles.chatbotSticker}
-            height={388}
-            src={asset("sticker-chatbot.png")}
-            width={369}
-          />
-
-          </div>
-        </section>
+        <div className={`${topStyles.surface} ${brandFonts}`}>
+          <SiteHeader />
+          <section aria-labelledby="hero-heading" className={topStyles.hero}>
+            <div className={topStyles.copy}>
+              <p className={topStyles.eyebrow}>Home</p>
+              <h1 className={topStyles.heading} id="hero-heading">
+                <span>THIS IS WHERE</span>
+                <span>FUTURES ARE</span>
+                <span>MADE.</span>
+              </h1>
+              <Image aria-hidden="true" alt="" className={topStyles.underline} height={33} src={asset("home-underline.svg")} unoptimized width={708} />
+              <p className={topStyles.subtitle}>Real challenges. Real skills. Real possibility.</p>
+              <p className={topStyles.description}>
+                Connecting education and industry through creative, hands-on experiences for young people.
+              </p>
+              <div className={topStyles.actions}>
+                <Link className={topStyles.button} href="/for-schools">For Schools</Link>
+                <Link className={`${topStyles.button} ${topStyles.secondary}`} href="/for-employers">For Employers</Link>
+              </div>
+            </div>
+            <div aria-label="Programme highlights" className={topStyles.collage}>
+              <Polaroid alt="Two students working together on a laptop" className={topStyles.photoTeam} src={asset("raw-07.jpeg")} />
+              <Polaroid alt="A mentor speaking with students" className={topStyles.photoSpeaker} objectPosition="center 37%" src={asset("raw-11.jpeg")} />
+              <Polaroid alt="A participant sketching a trainer design" className={topStyles.photoSketch} objectPosition="center 64%" src={asset("raw-20.jpeg")} />
+              <Polaroid alt="A student building a presentation on a laptop" className={topStyles.photoLaptop} src={asset("raw-16.jpeg")} />
+              <Image aria-hidden="true" alt="" className={topStyles.stars} height={388} src={asset("sticker-stars.png")} width={425} />
+            </div>
+          </section>
+        </div>
 
         <section aria-labelledby="showcase-heading" className={styles.showcaseIntro} id="showcase">
           <div className={styles.showcaseInner}>
-            <div
-              aria-label="Placeholder for 2026 work experience programme photography"
-              className={styles.showcaseVisual}
-              role="img"
-            >
-              <span className={styles.showcasePlaceholderLabel}>Image placeholder</span>
-              <span aria-hidden="true" className={styles.showcaseYear}>
-                2026
-              </span>
-              <span aria-hidden="true" className={styles.showcasePlaceholderFrame} />
+            <div className={styles.showcaseVisual}>
+              <Image
+                alt="Evo Academy work experience participants and mentors celebrating with their certificates"
+                className={styles.showcasePhoto}
+                height={853}
+                sizes="(max-width: 767px) 90vw, 44vw"
+                src="/wex-group.jpeg"
+                width={1280}
+              />
             </div>
 
             <div className={styles.showcaseCopy}>
@@ -300,7 +226,7 @@ export default function Home() {
               heading="Explore"
               links={[
                 { href: "#top", label: "Home" },
-                { href: "#why", label: "Why?" },
+                { href: "/about", label: "About" },
                 { href: "#programme", label: "Programme" },
                 { href: "#gallery", label: "Gallery" },
               ]}
@@ -310,8 +236,8 @@ export default function Home() {
               links={[
                 { href: "https://www.futuresforall.org/", label: "Futures For All" },
                 { href: "https://www.clarks.com/", label: "Clarks" },
-                { href: "#partners", label: "Evo Academy" },
-                { href: "#why", label: "Watch the film" },
+                { href: "/about", label: "Evo Academy" },
+                { href: "/work-experience-2026", label: "2026 Showcase" },
               ]}
             />
             <FooterLinkColumn

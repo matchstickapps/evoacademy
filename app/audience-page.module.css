@@ -1,0 +1,27 @@
+.heading { font-size: clamp(44px, 5vw, 96px); }
+.photo { aspect-ratio: 4 / 5; border: clamp(10px, 1vw, 19px) solid #fff; margin: 16px; position: relative; transform: rotate(4deg); }
+.photo img { object-fit: cover; }
+.approach { background: var(--electric-blue); }
+.inner { margin: auto; max-width: 1920px; padding: clamp(56px, 4.167vw, 80px) 6.25%; }
+.inner h2, .invitation h2 { font-family: var(--font-display), sans-serif; font-size: clamp(36px, 3.333vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; margin: 0; text-transform: uppercase; }
+.inner h2 { border-bottom: 6px solid var(--magenta); padding-bottom: 12px; width: fit-content; }
+.steps { display: grid; gap: 40px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 52px; }
+.number { color: var(--teal); font-family: var(--font-display), sans-serif; font-size: 20px; }
+.step h3 { color: var(--teal); font-family: var(--font-accent), sans-serif; font-size: clamp(28px, 2.083vw, 40px); font-weight: 700; line-height: 1.12; margin: 24px 0 18px; }
+.step p { font-family: var(--font-body), sans-serif; font-size: clamp(17px, 1.25vw, 24px); line-height: 1.5; margin: 0; }
+.invitation { align-items: center; display: flex; gap: 40px; justify-content: space-between; margin: auto; max-width: 1920px; padding: 80px 6.25%; }
+.invitation h2 { margin-top: 24px; max-width: 1000px; }
+.invitation > a { flex-shrink: 0; }
+.footer { align-items: center; background: #000; display: flex; font-family: var(--font-body), sans-serif; gap: 32px; justify-content: space-between; padding: 40px 6.25%; }
+.footer nav { display: flex; flex-wrap: wrap; gap: 24px; }
+.footer a { padding-block: 8px; text-decoration: none; }
+.footer a:hover { color: var(--teal); }
+@media (max-width: 767px) {
+  .heading { font-size: clamp(42px, 10vw, 68px); }
+  .photo { margin: 12px; }
+  .steps { gap: 36px; grid-template-columns: 1fr; }
+  .step { border-top: 1px solid rgb(255 255 255 / 0.25); padding-top: 24px; }
+  .invitation { align-items: flex-start; flex-direction: column; padding-block: 56px; }
+  .footer { align-items: flex-start; flex-direction: column; }
+  .footer nav { gap: 16px 24px; }
+}

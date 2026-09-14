@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ProgrammeFooter, ProgrammeHeader, SchoolCard, SectionHeading } from "./components";
 import { workExperienceProgramme } from "@/lib/work-experience";
 import styles from "./work-experience.module.css";
+import ProgrammeFilm from "./programme-film";
 
 export const metadata: Metadata = {
   title: "Work Experience 2026 | Evo Academy",
@@ -31,6 +32,10 @@ export default function WorkExperience2026Page() {
               Work Experience <span>2026</span>
             </h1>
             <p className={styles.overviewLead}>{programme.description}</p>
+            <div className={styles.heroActions}>
+              <a className={styles.heroButton} href="#video">Watch video</a>
+              <a className={`${styles.heroButton} ${styles.heroButtonSecondary}`} href="#schools">See work</a>
+            </div>
             <Image
               alt=""
               className={styles.overviewSticker}
@@ -57,9 +62,19 @@ export default function WorkExperience2026Page() {
           </div>
         </section>
 
-        <section className={styles.schoolsSection} id="schools">
+        <section aria-labelledby="video-heading" className={styles.filmSection} id="video">
           <div className={styles.sectionInner}>
-            <SectionHeading>Six schools</SectionHeading>
+            <SectionHeading id="video-heading">Work experience in action</SectionHeading>
+            <ProgrammeFilm />
+            <a className={styles.filmLink} href="https://www.youtube.com/watch?v=yK3cG6k9e2Y" rel="noreferrer" target="_blank">
+              Watch on YouTube <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
+
+        <section aria-labelledby="schools-heading" className={styles.schoolsSection} id="schools">
+          <div className={styles.sectionInner}>
+            <SectionHeading id="schools-heading">Six schools</SectionHeading>
             <div className={styles.schoolGrid}>
               {programme.schools.map((school) => (
                 <SchoolCard key={school.slug} school={school} />
