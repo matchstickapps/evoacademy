@@ -98,6 +98,12 @@
   overflow: hidden;
   position: relative;
   transform: rotate(-1.4deg);
+  transition: box-shadow 320ms ease, transform 420ms var(--ease-out-expo);
+}
+
+.showcaseInner .showcaseVisual:hover {
+  box-shadow: clamp(14px, 1.3vw, 26px) clamp(14px, 1.3vw, 26px) 0 var(--magenta);
+  transform: rotate(-0.4deg) scale(1.015);
 }
 
 .showcasePhoto {
@@ -162,8 +168,8 @@
   line-height: 1;
 }
 
-.showcaseCta:hover,
-.showcaseCta:focus-visible {
+.showcaseCopy .showcaseCta:hover,
+.showcaseCopy .showcaseCta:focus-visible {
   box-shadow: 12px 12px 0 var(--magenta);
   transform: translate(-4px, -4px);
 }
@@ -264,6 +270,14 @@
   z-index: 0;
 }
 
+.tealSwoosh img,
+.computerSticker img,
+.imageSticker img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
 .tealSwoosh {
   height: auto;
   left: -20.4%;
@@ -281,7 +295,6 @@
   left: 6.8%;
   position: absolute;
   top: -6.4%;
-  transform: rotate(-10.94deg);
   width: 12.5%;
   z-index: 5;
 }
@@ -323,15 +336,35 @@
   min-height: 0;
   overflow: hidden;
   position: relative;
+  transition: box-shadow 380ms ease, transform 420ms var(--ease-out-expo);
 }
 
 .galleryCard img {
   object-fit: cover;
-  transition: transform 450ms cubic-bezier(0.2, 0.75, 0.2, 1);
+  transition: transform 620ms cubic-bezier(0.2, 0.75, 0.2, 1);
 }
 
-.galleryCard:hover img {
-  transform: scale(1.045);
+.galleryCard::after {
+  background: linear-gradient(180deg, transparent 45%, rgb(219 0 255 / 0.35));
+  content: "";
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  transition: opacity 380ms ease;
+}
+
+.gallery .galleryCard:hover {
+  box-shadow: 0 18px 38px rgb(0 0 0 / 0.42);
+  transform: translateY(-8px);
+}
+
+.gallery .galleryCard:hover img {
+  transform: scale(1.07);
+}
+
+.gallery .galleryCard:hover::after {
+  opacity: 1;
 }
 
 .galleryTall {
@@ -343,7 +376,6 @@
   height: auto;
   position: absolute;
   right: 26.7%;
-  transform: rotate(10.61deg);
   width: 10.4%;
   z-index: 6;
 }
@@ -377,7 +409,7 @@
 .socialLinks a {
   display: block;
   height: clamp(20px, 1.25vw, 24px);
-  transition: opacity 160ms ease, transform 160ms ease;
+  transition: filter 260ms ease, opacity 160ms ease, transform 260ms var(--ease-overshoot);
   width: clamp(20px, 1.25vw, 24px);
 }
 
@@ -389,8 +421,8 @@
 
 .socialLinks a:hover,
 .socialLinks a:focus-visible {
-  opacity: 0.7;
-  transform: translateY(-2px);
+  opacity: 1;
+  transform: translateY(-4px) scale(1.12);
 }
 
 .footerColumn {
@@ -410,6 +442,7 @@
 .footerColumn a {
   color: #fff;
   text-decoration: none;
+  transition: color 200ms ease, transform 260ms var(--ease-out-expo);
   width: fit-content;
 }
 
@@ -418,6 +451,12 @@
   color: var(--teal);
   text-decoration: underline;
   text-underline-offset: 0.22em;
+  transform: translateX(5px);
+}
+
+.socialLinks a:hover,
+.socialLinks a:focus-visible {
+  filter: drop-shadow(0 0 10px rgb(0 255 248 / 0.7));
 }
 
 @media (max-width: 767px) {
@@ -453,7 +492,6 @@
     border-width: 6px;
     box-shadow: 10px 10px 0 var(--magenta);
     margin-right: 10px;
-    transform: rotate(-1deg);
   }
 
   .showcaseCopy {
@@ -522,7 +560,6 @@
   .computerSticker {
     left: 18px;
     top: -50px;
-    transform: rotate(-10deg);
     width: 100px;
   }
 
@@ -534,6 +571,7 @@
   }
 
   .galleryHint {
+    animation: swipeNudge 2.6s ease-in-out infinite;
     color: rgb(255 255 255 / 0.76);
     display: block;
     font-family: var(--font-accent), sans-serif;
@@ -643,4 +681,20 @@
   .footer {
     padding-inline: 20px;
   }
+}
+
+@keyframes swipeNudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(-7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .galleryHint { animation: none; }
+
+  .galleryCard,
+  .galleryCard img,
+  .showcaseVisual,
+  .showcaseCta,
+  .socialLinks a,
+  .footerColumn a { transition: none; }
 }

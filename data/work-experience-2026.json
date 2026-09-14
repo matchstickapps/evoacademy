@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "name": "Work Experience 2026",
-  "description": "Six weeks of practical creative work experience, bringing one school into the studio each week. Every cohort works in five or six small teams to research, design, build and present an original response to a live brief.",
+  "description": "Students reimagined a Clarks sub-brand, developing product concepts, brand identities and marketing materials before pitching to industry professionals—building creativity, confidence and presentation skills.",
   "duration": "6 weeks",
   "schoolCount": 6,
   "studentCount": 200,
@@ -497,7 +497,7 @@
       "location": "Bristol",
       "studentCount": 31,
       "summary": "Crispin joined Evo Academy for week 2, working in 6 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-11.jpeg",
+      "heroImage": "/shoe_crispin.png",
       "socialImages": [
         "/figma-assets/raw-11.jpeg"
       ],
@@ -1180,7 +1180,7 @@
       "location": "Weston-super-Mare",
       "studentCount": 28,
       "summary": "Westfield joined Evo Academy for week 3, working in 6 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-14.jpeg",
+      "heroImage": "/shoe_westfield.png",
       "socialImages": [
         "/figma-assets/raw-14.jpeg",
         "/figma-assets/raw-20.jpeg"
@@ -3045,7 +3045,7 @@
       "location": "Yeovil",
       "studentCount": 33,
       "summary": "Preston School joined Evo Academy for week 6, working in 6 teams to develop and present original responses to the live brief.",
-      "heroImage": "/figma-assets/raw-17.jpeg",
+      "heroImage": "/shoe_preston.png",
       "socialImages": [
         "/figma-assets/raw-17.jpeg"
       ],

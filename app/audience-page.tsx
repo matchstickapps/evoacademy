@@ -3,6 +3,7 @@ import Link from "next/link";
 import { brandFonts } from "./brand-fonts";
 import SiteHeader from "./site-header";
 import { contactUrl } from "./site-links";
+import { Reveal, Stagger } from "./motion";
 import topStyles from "./home-top.module.css";
 import styles from "./audience-page.module.css";
 
@@ -35,14 +36,14 @@ export default function AudiencePage(props: AudiencePageProps) {
               <Link className={`${topStyles.button} ${topStyles.secondary}`} href="/work-experience-2026">2026 Showcase</Link>
             </div>
           </div>
-          <figure className={styles.photo}>
+          <Reveal as="figure" className={styles.photo} delay={260} duration={1000} rotate="4deg" variant="right">
             <Image alt={props.imageAlt} fill loading="eager" sizes="(max-width: 767px) 88vw, 42vw" src={`/figma-assets/${props.image}`} />
-          </figure>
+          </Reveal>
         </section>
         <section aria-labelledby="approach-heading" className={styles.approach}>
           <div className={styles.inner}>
-            <h2 id="approach-heading">{props.sectionTitle}</h2>
-            <div className={styles.steps}>
+            <Reveal as="h2" duration={900} id="approach-heading" variant="draw">{props.sectionTitle}</Reveal>
+            <Stagger className={styles.steps} step={130}>
               {props.steps.map((step, index) => (
                 <article className={styles.step} key={step.title}>
                   <span aria-hidden="true" className={styles.number}>0{index + 1}</span>
@@ -50,16 +51,16 @@ export default function AudiencePage(props: AudiencePageProps) {
                   <p>{step.description}</p>
                 </article>
               ))}
-            </div>
+            </Stagger>
           </div>
         </section>
-        <section aria-labelledby="invitation-heading" className={styles.invitation}>
+        <Stagger as="section" aria-labelledby="invitation-heading" className={styles.invitation} step={140}>
           <div>
             <p className={topStyles.eyebrow}>Let’s build brighter futures</p>
             <h2 id="invitation-heading">{props.invitation}</h2>
           </div>
           <a className={topStyles.button} href={contactUrl}>Get in touch</a>
-        </section>
+        </Stagger>
       </main>
       <footer className={styles.footer}>
         <Link href="/">Evo Academy</Link>

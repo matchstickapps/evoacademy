@@ -1,0 +1,166 @@
+/*
+ * Shared motion primitives.
+ *
+ * Every "from" transform composes with an optional `--rot` custom property so a
+ * reveal can be dropped onto an element that is already rotated by the layout
+ * (polaroids, tilted cards) without fighting over the transform property.
+ */
+
+.reveal {
+  opacity: 0;
+  transition:
+    opacity var(--reveal-duration, 760ms) var(--reveal-ease, cubic-bezier(0.16, 1, 0.3, 1)),
+    transform var(--reveal-duration, 760ms) var(--reveal-ease, cubic-bezier(0.16, 1, 0.3, 1)),
+    clip-path var(--reveal-duration, 760ms) var(--reveal-ease, cubic-bezier(0.16, 1, 0.3, 1));
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.rise { transform: translate3d(0, 2.4rem, 0) rotate(var(--rot, 0deg)); }
+.fall { transform: translate3d(0, -1.8rem, 0) rotate(var(--rot, 0deg)); }
+.left { transform: translate3d(-3rem, 0, 0) rotate(var(--rot, 0deg)); }
+.right { transform: translate3d(3rem, 0, 0) rotate(var(--rot, 0deg)); }
+.pop { transform: rotate(var(--rot, 0deg)) scale(0.9); }
+.fade { transform: rotate(var(--rot, 0deg)); }
+
+.tilt {
+  transform: translate3d(0, 3rem, 0) rotate(calc(var(--rot, 0deg) + 5deg)) scale(0.93);
+}
+
+/* Wipes a rule/underline in from the left. */
+.draw {
+  clip-path: inset(0 100% 0 0);
+  transform: none;
+}
+
+.reveal.inView {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+  transform: translate3d(0, 0, 0) rotate(var(--rot, 0deg));
+  will-change: auto;
+}
+
+.pop.inView,
+.tilt.inView {
+  transform: rotate(var(--rot, 0deg)) scale(1);
+}
+
+/*
+ * Staggered groups: direct children inherit the reveal treatment and fire in
+ * sequence once the container enters view.
+ */
+.stagger > * {
+  opacity: 0;
+  transform: translate3d(0, 2.2rem, 0) rotate(var(--rot, 0deg));
+  transition:
+    opacity var(--reveal-duration, 720ms) cubic-bezier(0.16, 1, 0.3, 1),
+    transform var(--reveal-duration, 720ms) cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: calc(var(--reveal-delay, 0ms) + var(--i, 0) * var(--stagger, 90ms));
+}
+
+.staggerPop > * { transform: rotate(var(--rot, 0deg)) scale(0.92); }
+
+.stagger.inView > * {
+  opacity: 1;
+  transform: rotate(var(--rot, 0deg)) scale(1);
+}
+
+.stagger > *:nth-child(1) { --i: 0; }
+.stagger > *:nth-child(2) { --i: 1; }
+.stagger > *:nth-child(3) { --i: 2; }
+.stagger > *:nth-child(4) { --i: 3; }
+.stagger > *:nth-child(5) { --i: 4; }
+.stagger > *:nth-child(6) { --i: 5; }
+.stagger > *:nth-child(7) { --i: 6; }
+.stagger > *:nth-child(8) { --i: 7; }
+.stagger > *:nth-child(9) { --i: 8; }
+.stagger > *:nth-child(10) { --i: 9; }
+.stagger > *:nth-child(11) { --i: 10; }
+.stagger > *:nth-child(12) { --i: 11; }
+.stagger > *:nth-child(n + 13) { --i: 12; }
+
+/* Scroll progress + docked-header rail. */
+.progressTrack {
+  height: 3px;
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 90;
+}
+
+.progressBar {
+  background: linear-gradient(90deg, #00fff8, #db00ff 65%, #00fff8);
+  height: 100%;
+  opacity: 0;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: opacity 240ms ease;
+  width: 100%;
+}
+
+.progressVisible { opacity: 1; }
+
+/* Marquee ticker. */
+.ticker {
+  --ticker-duration: 42s;
+  background: var(--magenta, #db00ff);
+  border-block: 3px solid #000;
+  color: #fff;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  user-select: none;
+  z-index: 2;
+}
+
+.tickerTrack {
+  animation: tickerScroll var(--ticker-duration) linear infinite;
+  display: flex;
+  flex: 0 0 auto;
+  gap: clamp(28px, 3vw, 58px);
+  padding: clamp(14px, 1.1vw, 22px) clamp(28px, 3vw, 58px) clamp(14px, 1.1vw, 22px) 0;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.ticker:hover .tickerTrack { animation-play-state: paused; }
+
+.tickerItem {
+  align-items: center;
+  display: flex;
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(20px, 1.9vw, 36px);
+  font-weight: 780;
+  gap: clamp(28px, 3vw, 58px);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.tickerItem::after {
+  color: var(--teal, #00fff8);
+  content: "✳";
+  font-size: 0.72em;
+}
+
+@keyframes tickerScroll {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-100%, 0, 0); }
+}
+
+/* Counters hold their own width so the layout never jitters mid-count. */
+.counter { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .stagger > * {
+    clip-path: none !important;
+    opacity: 1 !important;
+    transform: rotate(var(--rot, 0deg)) !important;
+    transition: none !important;
+  }
+
+  .tickerTrack { animation: none; }
+  .progressBar { transition: none; }
+}

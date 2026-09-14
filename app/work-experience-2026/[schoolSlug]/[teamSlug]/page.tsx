@@ -6,6 +6,7 @@ import { ProgrammeFooter, ProgrammeHeader, SectionHeading } from "../../componen
 import MediaSlider from "../../media-slider";
 import { getAllTeamParams, getTeam } from "@/lib/work-experience";
 import styles from "../../work-experience.module.css";
+import { Reveal, Stagger } from "../../../motion";
 
 type TeamPageProps = {
   params: Promise<{ schoolSlug: string; teamSlug: string }>;
@@ -59,18 +60,20 @@ export default async function TeamPage({ params }: TeamPageProps) {
                 width={620}
               />
             </div>
-            <MediaSlider
-              presentationUrl={team.presentationUrl}
-              slides={team.slides}
-              teamName={team.name}
-            />
+            <Reveal delay={200} duration={900} variant="pop">
+              <MediaSlider
+                presentationUrl={team.presentationUrl}
+                slides={team.slides}
+                teamName={team.name}
+              />
+            </Reveal>
           </div>
         </section>
 
         <section className={styles.otherTeams}>
           <div className={styles.sectionInner}>
             <SectionHeading>More from {school.name}</SectionHeading>
-            <div className={styles.otherTeamsGrid}>
+            <Stagger className={styles.otherTeamsGrid} step={90}>
               {otherTeams.map((candidate, index) => (
                 <Link
                   className={styles.otherTeamLink}
@@ -81,7 +84,7 @@ export default async function TeamPage({ params }: TeamPageProps) {
                   <strong>{candidate.name}</strong>
                 </Link>
               ))}
-            </div>
+            </Stagger>
           </div>
         </section>
 

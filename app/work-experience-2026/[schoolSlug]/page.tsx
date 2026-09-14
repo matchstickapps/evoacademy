@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ProgrammeFooter, ProgrammeHeader, SectionHeading, TeamCard } from "../components";
 import { getSchool, workExperienceProgramme } from "@/lib/work-experience";
 import styles from "../work-experience.module.css";
+import { Reveal, Stagger } from "../../motion";
 
 type SchoolPageProps = {
   params: Promise<{ schoolSlug: string }>;
@@ -62,50 +63,46 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
               <p className={styles.schoolCount}>{school.studentCount} students</p>
             </div>
 
-            <div className={styles.schoolHeroImage}>
+            <Reveal className={styles.schoolHeroImage} delay={220} duration={1000} rotate="-4deg" variant="right">
               <Image alt={`${school.name} students during work experience`} fill priority sizes="55vw" src={school.heroImage} />
-            </div>
-            <Image
-              alt=""
-              className={styles.schoolHeroSticker}
-              height={388}
-              src="/figma-assets/sticker-stars.png"
-              width={425}
-            />
+            </Reveal>
+            <Reveal aria-hidden="true" className={styles.schoolHeroSticker} delay={520} rotate="13deg" variant="pop">
+              <Image alt="" height={388} src="/figma-assets/sticker-stars.png" width={425} />
+            </Reveal>
           </div>
         </section>
 
         <section className={styles.schoolIntroduction}>
           <div className={styles.sectionInner}>
-            <div className={styles.schoolIntroImage}>
+            <Reveal className={styles.schoolIntroImage} duration={950} variant="left">
               <Image alt={`${school.name} team workshop`} fill sizes="(max-width: 767px) 90vw, 48vw" src="/figma-assets/raw-15.jpeg" />
-            </div>
-            <div className={styles.schoolIntroCopy}>
+            </Reveal>
+            <Stagger className={styles.schoolIntroCopy} step={120}>
               <strong>Inside week {school.week}</strong>
               <p>{school.summary}</p>
               <p>
                 Across five focused days, {school.teams.length} teams moved from first observations to a finished
                 story, prototype and presentation.
               </p>
-            </div>
+            </Stagger>
           </div>
         </section>
 
         <section className={styles.teamsSection}>
           <div className={styles.sectionInner}>
             <SectionHeading>Teams</SectionHeading>
-            <div className={styles.teamGrid}>
+            <Stagger className={styles.teamGrid} step={90}>
               {school.teams.map((team, index) => (
                 <TeamCard key={team.slug} schoolSlug={school.slug} team={team} teamNumber={index + 1} />
               ))}
-            </div>
+            </Stagger>
           </div>
         </section>
 
         <section className={styles.awardsSection}>
           <div className={styles.sectionInner}>
             <SectionHeading>Awards</SectionHeading>
-            <div className={styles.awardsGrid}>
+            <Stagger className={styles.awardsGrid} step={140}>
               {awards.map((award, index) => (
                 <article className={styles.awardCard} key={award.label}>
                   <div className={styles.awardMedal}>{String(index + 1).padStart(2, "0")}</div>
@@ -115,16 +112,16 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
                   </div>
                 </article>
               ))}
-            </div>
+            </Stagger>
           </div>
         </section>
 
         {school.socialImages.length > 0 && (
           <section className={styles.socialSection}>
             <SectionHeading>Social content</SectionHeading>
-            <div className={styles.socialGallery}>
+            <Stagger className={styles.socialGallery} step={80}>
               {school.socialImages.map((image, index) => (
-                <div className={styles.socialImage} key={image}>
+                <div className={styles.socialImage} key={`${image}-${index}`}>
                   <Image
                     alt={`${school.name} social content ${index + 1}`}
                     fill
@@ -133,7 +130,7 @@ export default async function SchoolPage({ params }: SchoolPageProps) {
                   />
                 </div>
               ))}
-            </div>
+            </Stagger>
           </section>
         )}
 

@@ -25,3 +25,24 @@
   .footer { align-items: flex-start; flex-direction: column; }
   .footer nav { gap: 16px 24px; }
 }
+
+/* Motion — selectors are deliberately specific so they outrank the shared
+   reveal classes, whose stylesheet order is not guaranteed. */
+.photo { transition: box-shadow 420ms ease, transform 520ms var(--ease-out-expo); }
+figure.photo:hover { box-shadow: 0 26px 60px rgb(0 0 0 / 0.4); }
+.step { transition: transform 420ms var(--ease-out-expo); }
+.step h3 { transition: color 220ms ease; }
+.number { display: inline-block; transition: transform 420ms var(--ease-overshoot); }
+.steps .step:hover { transform: translateY(-6px); }
+.step:hover .number { transform: scale(1.4); }
+.step:hover h3 { color: var(--magenta); }
+.footer a { transition: color 200ms ease, transform 260ms var(--ease-out-expo); }
+.footer a:hover { transform: translateY(-2px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .photo,
+  .step,
+  .number,
+  .step h3,
+  .footer a { transition: none; }
+}

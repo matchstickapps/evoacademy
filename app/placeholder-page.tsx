@@ -4,6 +4,7 @@ import { brandFonts } from "./brand-fonts";
 import SiteHeader from "./site-header";
 import topStyles from "./home-top.module.css";
 import styles from "./audience-page.module.css";
+import { Reveal } from "./motion";
 
 type PlaceholderPageProps = {
   title: string;
@@ -29,9 +30,9 @@ export default function PlaceholderPage({ title, subtitle, description, image, i
               <Link className={topStyles.button} href="/work-experience-2026">Explore the 2026 showcase</Link>
             </div>
           </div>
-          <figure className={styles.photo}>
+          <Reveal as="figure" className={styles.photo} delay={260} duration={1000} rotate="4deg" variant="right">
             <Image alt={imageAlt} fill loading="eager" sizes="(max-width: 767px) 88vw, 42vw" src={`/figma-assets/${image}`} />
-          </figure>
+          </Reveal>
         </section>
       </main>
     </div>

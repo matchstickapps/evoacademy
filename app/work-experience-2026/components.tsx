@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { School, Team } from "@/lib/work-experience";
+import { ScrollProgress, Stagger } from "../motion";
 import styles from "./work-experience.module.css";
 
 const asset = (name: string) => `/figma-assets/${name}`;
@@ -8,6 +9,7 @@ const asset = (name: string) => `/figma-assets/${name}`;
 export function ProgrammeHeader() {
   return (
     <header className={styles.siteHeader}>
+      <ScrollProgress />
       <div className={styles.siteHeaderInner}>
         <div className={styles.partnerMarks}>
           <Link aria-label="Evo Academy home" className={styles.evoMark} href="/">
@@ -34,7 +36,7 @@ export function ProgrammeHeader() {
 export function ProgrammeFooter() {
   return (
     <footer className={styles.siteFooter}>
-      <div className={styles.siteFooterInner}>
+      <Stagger className={styles.siteFooterInner} step={120}>
         <div>
           <p className={styles.footerWordmark}>Evo Academy</p>
           <p className={styles.footerNote}>Work experience, built around real ideas and real collaboration.</p>
@@ -55,17 +57,17 @@ export function ProgrammeFooter() {
             <Image alt="" height={24} src={asset("svg-02.svg")} unoptimized width={24} />
           </a>
         </nav>
-      </div>
+      </Stagger>
     </footer>
   );
 }
 
 export function SectionHeading({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <div className={styles.sectionHeading}>
+    <Stagger className={styles.sectionHeading} step={140}>
       <h2 id={id}>{children}</h2>
       <Image alt="" height={35} src={asset("svg-14.svg")} unoptimized width={385} />
-    </div>
+    </Stagger>
   );
 }
 

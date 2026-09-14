@@ -36,6 +36,7 @@ export default function MediaSlider({ presentationUrl, slides, teamName }: Media
           <Image
             alt={activeSlide.alt}
             fill
+            key={activeIndex}
             priority={activeIndex === 0}
             sizes="(max-width: 767px) 92vw, 74vw"
             src={activeSlide.src}
@@ -44,6 +45,7 @@ export default function MediaSlider({ presentationUrl, slides, teamName }: Media
           <iframe
             allow="fullscreen; picture-in-picture; autoplay"
             allowFullScreen
+            key={activeIndex}
             loading="lazy"
             src={activeSlide.src + (activeSlide.src.includes("?") ? "&" : "?") + "muted=1"}
             title={activeSlide.title}

@@ -24,7 +24,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={`${googleSans.variable} ${bricolage.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <noscript>
+          {/* Scroll reveals start hidden, so show everything when JS never arrives. */}
+          <style>{`[data-reveal],[data-stagger]>*{clip-path:none!important;opacity:1!important;transform:rotate(var(--rot,0deg))!important}`}</style>
+        </noscript>
+        {children}
+      </body>
     </html>
   );
 }
