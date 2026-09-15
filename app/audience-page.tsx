@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { brandFonts } from "./brand-fonts";
 import SiteHeader from "./site-header";
+import WhyEvoSection from "./why-evo-section";
 import { contactUrl } from "./site-links";
 import { Reveal, Stagger } from "./motion";
 import topStyles from "./home-top.module.css";
@@ -40,6 +41,7 @@ export default function AudiencePage(props: AudiencePageProps) {
             <Image alt={props.imageAlt} fill loading="eager" sizes="(max-width: 767px) 88vw, 42vw" src={`/figma-assets/${props.image}`} />
           </Reveal>
         </section>
+        <WhyEvoSection />
         <section aria-labelledby="approach-heading" className={styles.approach}>
           <div className={styles.inner}>
             <Reveal as="h2" duration={900} id="approach-heading" variant="draw">{props.sectionTitle}</Reveal>

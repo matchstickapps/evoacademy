@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { brandFonts } from "./brand-fonts";
 import SiteHeader from "./site-header";
 import topStyles from "./home-top.module.css";
@@ -12,9 +13,10 @@ type PlaceholderPageProps = {
   description: string;
   image: string;
   imageAlt: string;
+  children?: ReactNode;
 };
 
-export default function PlaceholderPage({ title, subtitle, description, image, imageAlt }: PlaceholderPageProps) {
+export default function PlaceholderPage({ title, subtitle, description, image, imageAlt, children }: PlaceholderPageProps) {
   return (
     <div className={`${topStyles.surface} ${brandFonts}`} style={{ minHeight: "100svh" }}>
       <SiteHeader />
@@ -34,6 +36,7 @@ export default function PlaceholderPage({ title, subtitle, description, image, i
             <Image alt={imageAlt} fill loading="eager" sizes="(max-width: 767px) 88vw, 42vw" src={`/figma-assets/${image}`} />
           </Reveal>
         </section>
+        {children}
       </main>
     </div>
   );

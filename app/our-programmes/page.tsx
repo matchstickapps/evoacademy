@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import PlaceholderPage from "../placeholder-page";
+import WorkExperienceGap from "./work-experience-gap";
+import OpportunityChallenges from "./opportunity-challenges";
 
 export const metadata: Metadata = {
   title: "Our Programmes | Evo Academy",
@@ -13,5 +15,8 @@ export default function OurProgrammes() {
     description="Creative, hands-on experiences that connect young people with the world of work. More about our programmes is on its way."
     image="raw-07.jpeg"
     imageAlt="Students working together at a laptop during an Evo Academy workshop"
-  />;
+  >
+    <WorkExperienceGap />
+    <OpportunityChallenges />
+  </PlaceholderPage>;
 }

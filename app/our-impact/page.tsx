@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PlaceholderPage from "../placeholder-page";
+import ProvenImpact from "./proven-impact";
 
 export const metadata: Metadata = {
   title: "Our Impact | Evo Academy",
@@ -13,5 +14,7 @@ export default function OurImpact() {
     description="The people, projects and possibilities behind our work. We’ll be sharing more stories from our programmes here soon."
     image="raw-16.jpeg"
     imageAlt="A student creating a digital presentation during an Evo Academy workshop"
-  />;
+  >
+    <ProvenImpact />
+  </PlaceholderPage>;
 }
