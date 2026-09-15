@@ -118,8 +118,6 @@ export default function Home() {
           </section>
         </div>
 
-        <Ticker items={["Discover", "Create", "Build", "Showcase"]} />
-
         <section aria-labelledby="showcase-heading" className={styles.showcaseIntro} id="showcase">
           <div className={styles.showcaseInner}>
             <Reveal className={styles.showcaseVisual} rotate="-1.4deg" variant="left">
